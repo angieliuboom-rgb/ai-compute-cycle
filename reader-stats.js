@@ -1,9 +1,10 @@
 (() => {
-  const page = document.currentScript?.dataset.page;
+  const script = document.currentScript;
+  const page = script?.dataset.page;
   const publicSite = "https://ai-capex-cycle-lqj.chalkytrail12.chatgpt.site";
   const githubSite = "https://angieliuboom-rgb.github.io";
   // Offline copies have no tracker. Automated checks and browser privacy signals opt out.
-  if (!["main", "coreweave"].includes(page) ||
+  if (!["main", "coreweave", "btc-stress"].includes(page) ||
       ![publicSite, githubSite].includes(location.origin) ||
       navigator.webdriver || navigator.onLine === false ||
       navigator.globalPrivacyControl === true ||
@@ -63,11 +64,18 @@
 
   let event;
   let engaged = false;
+  let deepEngaged = false;
+  let reachedBodyThreshold = false;
+  // New reports may identify their body explicitly; existing reports use main.
+  // Source lists, navigation and footers outside this element are not its depth.
+  const article = document.querySelector("#report-body") || document.querySelector("main article") ||
+    document.querySelector("article") || document.querySelector("main");
+  const measureDeep = script?.dataset.deepEngagement !== "off" && Boolean(article);
   let totalVisible = 0;
   let visibleSince = null;
   let timer;
 
-  async function send(isEngaged, attempt = 0) {
+  async function send(state, attempt = 0) {
     if (navigator.onLine === false) return;
     try {
       const response = await fetch(publicSite + "/api/analytics/visit", {
@@ -76,20 +84,45 @@
         referrerPolicy: "origin",
         headers: { "Content-Type": "text/plain;charset=UTF-8" },
         keepalive: true,
-        body: JSON.stringify({ ...event, engaged: isEngaged })
+        body: JSON.stringify({ ...event, ...state })
       });
       if (response.ok || response.status < 500) return;
     } catch {
       // A transient disconnect can occur after the server has already counted this view.
     }
-    if (attempt < 2) setTimeout(() => send(isEngaged, attempt + 1), 1500 * (attempt + 1));
+    if (attempt < 2) setTimeout(() => send(state, attempt + 1), 1500 * (attempt + 1));
+  }
+
+  function sendState() {
+    if (!event) return;
+    // Missing means unmeasured, not false. The old HTML/old clients need no flag.
+    void send({engaged, ...(measureDeep ? {deepEngaged} : {})});
+  }
+
+  function checkBodyDepth() {
+    if (!measureDeep || deepEngaged || document.visibilityState !== "visible") return;
+    const rect = article.getBoundingClientRect();
+    const height = rect.height;
+    const viewport = window.innerHeight || document.documentElement.clientHeight;
+    if (!Number.isFinite(height) || height <= 0 || !Number.isFinite(viewport) || viewport <= 0) return;
+    // Require some article content in the viewport. A footer-only deep link
+    // should not claim that the body was encountered.
+    if (rect.bottom <= 0 || rect.top >= viewport) return;
+    // For a short body the end must enter the viewport, not merely its midpoint.
+    const requiredDepth = height <= viewport ? height : height / 2;
+    if (viewport - rect.top >= requiredDepth) reachedBodyThreshold = true;
+    if (engaged && reachedBodyThreshold) {
+      deepEngaged = true;
+      sendState();
+    }
   }
 
   function markEngaged() {
     if (engaged) return;
     engaged = true;
     clearTimeout(timer);
-    void send(true);
+    if (measureDeep && reachedBodyThreshold) deepEngaged = true;
+    sendState();
   }
 
   function checkTime() {
@@ -108,13 +141,16 @@
   }
 
   function resume() {
-    if (document.visibilityState !== "visible" || visibleSince !== null || engaged) return;
+    if (document.visibilityState !== "visible") return;
     if (!event) {
       event = { viewId: newId(), readerId: getReaderId(), page, source: sourceCategory() };
-      void send(false);
+      sendState();
     }
-    visibleSince = performance.now();
-    checkTime();
+    if (visibleSince === null && !engaged) {
+      visibleSince = performance.now();
+      checkTime();
+    }
+    checkBodyDepth();
   }
 
   document.addEventListener("visibilitychange", () => {
@@ -123,5 +159,13 @@
   });
   window.addEventListener("pagehide", pause);
   window.addEventListener("pageshow", resume);
+  // These listeners only observe reading; failed analytics never changes or
+  // blocks report rendering, navigation or interactions.
+  window.addEventListener("scroll", checkBodyDepth, {passive: true});
+  window.addEventListener("resize", checkBodyDepth, {passive: true});
+  if (measureDeep && typeof ResizeObserver === "function") {
+    const observer = new ResizeObserver(checkBodyDepth);
+    observer.observe(article);
+  }
   resume();
 })();
