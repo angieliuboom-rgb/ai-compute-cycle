@@ -6,10 +6,10 @@
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#173d33">
 <title>BTC 极端下跌的跨资产传导｜压力测试与实证验证｜刘秋君</title>
-<meta name="description" content="独立BTC研究专题：新增跌10%、20%、30%的直接损失与现金缺口表，比较纳指、半导体、黄金和白银的历史传导证据。43,000美元为固定情景参考价。">
+<meta name="description" content="独立BTC研究专题：新增短时插针、连环强平与三万美元以下的路径压力，区分跌幅、付款期限和跨资产传导证据。">
 <meta name="author" content="刘秋君">
 <meta property="og:title" content="BTC 极端下跌的跨资产传导｜独立专题研究">
-<meta property="og:description" content="BTC再跌10%、20%、30%，哪些损失能算清？直接敞口、补现金链条、四类资产历史检验。作者：刘秋君。">
+<meta property="og:description" content="同样跌到三万美元，几分钟和两天的风险为何不同？插针、强平阈值、现金到账与跨资产传导。作者：刘秋君。">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:site_name" content="刘秋君 · BTC 专题研究">
@@ -32,6 +32,10 @@
 @media(max-width:660px){.tx-metrics{grid-template-columns:1fr;gap:14px}.tx-metric{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 10px;padding-top:10px}.tx-metric b{font-size:25px;grid-column:2;grid-row:1/3;align-self:center}.tx-metric span,.tx-metric small{grid-column:1}.tx-exposure-grid,.tx-cash-steps{grid-template-columns:1fr}.tx-exposure-grid{gap:14px}.tx-cash-steps{gap:15px}.tx-ci-row{grid-template-columns:82px minmax(0,1fr) 65px;gap:8px;font-size:14px;min-height:50px}.tx-ci-axis{grid-template-columns:82px minmax(0,1fr) 65px;gap:8px;font-size:12px}.tx-ci-value{font-size:13px}.tx-ci-name{font-size:14px}.tx-table{min-width:540px;font-size:14px}.tx-detail-table{min-width:680px}.tx-validation{padding:4px 15px 12px}.tx-intro,.tx-takeaway{font-size:16px}.tx-ci-ticks span:not(.major){display:none}}
 @media print{.tx-interactive{display:none!important}.tx-exposure-grid,.tx-cash-steps{display:block}.tx-ci-row,.tx-ci-axis{font-size:9pt}.tx-table,.tx-detail-table{min-width:0}.tx-section .technical p,.tx-exposure-grid p,.tx-cash-steps p{font-size:9pt}.tx-ci-track,.tx-ci-range,.tx-ci-dot{print-color-adjust:exact}}
 
+.pr-loop{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:23px 0 14px}.pr-loop>div{padding:17px 18px;background:#edf3e9;border:1px solid var(--line);border-top:3px solid var(--accent)}.pr-loop b{font-size:18px;color:var(--ink)}.pr-loop p{font-size:15px;line-height:1.8;margin:8px 0 0}.pr-caption{font-size:14px;line-height:1.9;color:var(--muted)}.pr-history{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:23px;margin:23px 0}.pr-history>div{min-width:0;border-top:2px solid var(--accent);padding-top:13px}.pr-history h3{font-size:19px;margin:8px 0}.pr-history p{font-size:15px}.pr-history .pr-caption{font-size:14px}.pr-history .labelled{font-size:14px}.pr-emphasis{padding:16px 19px;background:#faf0e4;border-left:4px solid var(--amber);margin:22px 0;font-size:16px;line-height:1.9}.pr-emphasis p{margin:0}.pr-cash-figure{margin:23px 0}.pr-endpoint-controls{display:none;flex-wrap:wrap;gap:8px;margin:17px 0}.js .pr-endpoint-controls{display:flex}.pr-endpoint-controls button{border:1px solid #9bb5a5;border-radius:4px;padding:8px 12px;min-height:44px;background:var(--paper);font-size:15px;color:var(--ink)}.pr-endpoint-controls button[aria-pressed=true]{background:var(--ink);color:white}.pr-result-heading{font-size:17px;color:var(--ink);font-weight:650}.pr-cash-grid{display:grid;gap:19px;margin:22px 0}.pr-cash-row{display:grid;grid-template-columns:minmax(95px,1fr) minmax(0,2fr) 94px;gap:13px;align-items:center}.pr-cash-row b{font-size:16px;font-variant-numeric:tabular-nums}.pr-cash-row small{display:block;font-size:14px;color:var(--muted);font-weight:400;line-height:1.7}.pr-cash-row strong{font-size:20px;white-space:nowrap;text-align:right;color:var(--rust);font-variant-numeric:tabular-nums}.pr-cash-row strong small{font-size:13px;white-space:normal;line-height:1.5}.pr-cash-track{height:16px;background:#e9eee6}.pr-cash-track i{display:block;width:var(--pr-w);height:100%;background:var(--rust)}.pr-cash-row:last-child .pr-cash-track i{background:var(--amber)}.pr-threshold-table td:first-child,.pr-price-table td:first-child{font-weight:650}.pr-cash-figure .technical{background:transparent;margin-bottom:0}.pr-cash-figure .technical p{font-size:14px}
+@media(max-width:660px){.pr-loop,.pr-history{grid-template-columns:1fr}.pr-loop>div{padding:15px}.pr-history{gap:17px}.pr-history h3{font-size:19px}.pr-cash-row{grid-template-columns:minmax(80px,1fr) 95px;gap:5px 13px}.pr-cash-row strong{grid-column:2;grid-row:1;font-size:21px}.pr-cash-track{grid-row:2;grid-column:1/-1;height:13px;margin-top:5px}.pr-cash-row b{font-size:16px}.pr-emphasis{padding:14px 15px}.pr-result-heading{font-size:16px}.pr-cash-figure{padding:18px 14px}.pr-endpoint-controls button{padding:8px 10px}.pr-caption{font-size:14px}}
+@media print{.pr-endpoint-controls{display:none!important}.pr-loop,.pr-history{grid-template-columns:1fr 1fr}.pr-loop p,.pr-history p,.pr-caption{font-size:9pt}.pr-cash-row{grid-template-columns:1fr 2fr 1fr}.pr-cash-row b,.pr-cash-row small{font-size:9pt}.pr-cash-row strong{font-size:14pt}}
+
 </style>
 </head>
 <body>
@@ -39,21 +43,69 @@
 <header><div class="hero">
 <div class="kicker">BTC LIQUIDITY RESEARCH · 独立专题</div>
 <h1>BTC 极端下跌<span>会怎样传到其他<br>金融资产？</span></h1>
-<p class="dek">BTC 再跌 10%、20%、30%，直接持仓少多少钱、杠杆账户要补多少现金，股市与金银的联动又有多少历史证据？</p>
-<p class="byline">作者　刘秋君　｜　观察日：2026 年 12 月 5 日（新加坡时间，SGT / UTC+8）<br>研究版本 v1.2 · 新增跌幅与跨资产传导量化 · 资料核读截至 22:22 SGT<br>43,000 美元为固定情景参考价，页面不提供实时行情</p>
-<div class="actions"><a class="primary" href="#transmission">看新增量化专题</a><a href="#prices">查看价格压力测试</a><button type="button" id="share">分享本专题</button><button type="button" id="download">保存离线版</button></div>
+<p class="dek">BTC 若短时跌到三万美元并继续下探，插针和连环强平怎样放大压力？把价格低点、补款时间和其他资产的传导分开核验。</p>
+<p class="byline">作者　刘秋君　｜　观察日：2026 年 12 月 5 日（新加坡时间，SGT / UTC+8）<br>研究版本 v1.3 · 新增短时插针与连环强平 · 路径机制复核 22:52 SGT<br>行情观察沿用文中时点（本轮复核 22:22 SGT），未刷新为实时行情<br>43,000 美元为固定情景参考价，页面不提供实时行情</p>
+<div class="actions"><a class="primary" href="#path-risk">看插针与连环强平</a><a href="#transmission">查看跨资产量化</a><button type="button" id="share">分享本专题</button><button type="button" id="download">保存离线版</button></div>
 </div></header>
 <div class="layout">
-<aside><nav aria-label="桌面报告目录"><p class="label">阅读路径</p><a href="#conclusion">核心判断</a><a href="#transmission">新增：跌幅与跨资产传导</a><a href="#validation">历史现金链条</a><a href="#history">历史跨资产对照</a><a href="#stocktests">原有 SOX 稳健性检验</a><a href="#observed">本轮已观察事实</a><a href="#prices">BTC 价格压力</a><a href="#reserves">黄金与储备缓冲</a><a href="#redemptions">稳定币现金赎回</a><a href="#security">量子安全与归因</a><a href="#signals">判断升级条件</a><a href="#method">方法与数据边界</a><a href="#sources">资料来源</a><small>事实、历史快照与情景假设<br>在文中分别标明。<br><br>正文无需登录。<br>统计失败不影响阅读。</small></nav></aside>
+<aside><nav aria-label="桌面报告目录"><p class="label">阅读路径</p><a href="#conclusion">核心判断</a><a href="#path-risk">新增：插针与连环强平</a><a href="#transmission">跌幅与跨资产传导</a><a href="#validation">历史现金链条</a><a href="#history">历史跨资产对照</a><a href="#stocktests">原有 SOX 稳健性检验</a><a href="#observed">本轮已观察事实</a><a href="#prices">BTC 价格压力</a><a href="#reserves">黄金与储备缓冲</a><a href="#redemptions">稳定币现金赎回</a><a href="#security">量子安全与归因</a><a href="#signals">判断升级条件</a><a href="#method">方法与数据边界</a><a href="#sources">资料来源</a><small>事实、历史快照与情景假设<br>在文中分别标明。<br><br>正文无需登录。<br>统计失败不影响阅读。</small></nav></aside>
 <main>
-<details class="mobile-toc"><summary>报告目录 · 跳到关心的问题</summary><nav aria-label="手机报告目录"><a href="#conclusion">核心判断</a><a href="#transmission">新增：跌幅与跨资产传导</a><a href="#validation">历史现金链条</a><a href="#history">历史跨资产对照</a><a href="#stocktests">原有 SOX 稳健性检验</a><a href="#observed">本轮已观察事实</a><a href="#prices">BTC 价格压力</a><a href="#reserves">黄金与储备缓冲</a><a href="#redemptions">稳定币现金赎回</a><a href="#security">量子安全与归因</a><a href="#signals">判断升级条件</a><a href="#method">方法与数据边界</a><a href="#sources">资料来源</a></nav></details>
+<details class="mobile-toc"><summary>报告目录 · 跳到关心的问题</summary><nav aria-label="手机报告目录"><a href="#conclusion">核心判断</a><a href="#path-risk">新增：插针与连环强平</a><a href="#transmission">跌幅与跨资产传导</a><a href="#validation">历史现金链条</a><a href="#history">历史跨资产对照</a><a href="#stocktests">原有 SOX 稳健性检验</a><a href="#observed">本轮已观察事实</a><a href="#prices">BTC 价格压力</a><a href="#reserves">黄金与储备缓冲</a><a href="#redemptions">稳定币现金赎回</a><a href="#security">量子安全与归因</a><a href="#signals">判断升级条件</a><a href="#method">方法与数据边界</a><a href="#sources">资料来源</a></nav></details>
 <article id="report-body">
 <section aria-labelledby="conclusion">
 <div class="labelled" id="conclusion">核心判断</div>
-<div class="lead"><p><strong>加密市场的压力确实能传到银行和债券市场。现有证据还不能把 BTC 的跌幅，可靠换算成整个股市会跌多少。</strong></p><p>关键要沿着现金走：客户是否真的提款，谁因此缺钱，谁必须卖债或卖股票，买方又能接住多少。本文先给历史验证，再做价格情景；本轮尚缺完整的现金赎回、机构保证金和共同持仓记录。</p></div>
+<div class="lead"><p><strong>加密市场的压力确实能传到银行和债券市场。现有证据还不能把 BTC 的跌幅，可靠换算成整个股市会跌多少。</strong></p><p>关键要沿着现金与时间走：谁必须在什么期限前补款，资金能否到账，谁因此卖债或卖股票，买方又能接住多少。日频回归也不能排除分钟级插针和连环强平；本轮尚缺完整的高频订单簿、机构保证金及共同持仓记录。</p></div>
 <p>12 月 5 日早间报道记录了 BTC 约 <strong>42,715 美元</strong>的低点及随后回升；本次核读 Coinbase 的美元转换页，页面显示约 <strong>42,440 美元</strong>。后者没有明确报价时区，本文只把它作为日期固定的页面观察。为便于各版本对照，仍用 <strong>43,000 美元</strong>作为情景起点，<strong>不代表读者打开网页时的实时现价</strong>。<a class="sup" href="#src-price">[1]</a><a class="sup" href="#src-price-update">[21]</a></p>
 <p>这份研究分别回答两件事：<strong>历史上哪些传导已经发生或被检验过</strong>，以及<strong>在给定假设下可能需要筹多少现金</strong>。后者不能替代前者；假设卖债金额也不能直接换算为美债利率或股市跌幅。</p>
 </section>
+<section aria-labelledby="path-risk">
+<h2 id="path-risk">短时插针与连环强平：下跌速度为什么也重要</h2>
+<p><strong>从 43,000 美元到 30,000 美元，慢慢跌和几分钟内跌完，对固定持仓的终点估值损失相同；对需要补保证金的账户，结果却可能很不同。</strong>补款来不及、标记价穿过维持保证金线、卖单同时涌入而买盘变薄，都可能让最初的下跌变成自我强化的过程。它更接近<strong>非线性下跌</strong>，不能用一条恒定的股市传导比例概括。<a class="sup" href="#src-path-liquidity">[28]</a></p>
+<div class="pr-loop" role="group" aria-label="可能的强平反馈机制，非本轮已确认事件">
+<div><b>1. 价格先下跌</b><p>账户权益减少；若抵押品也跌，缓冲同时收缩。</p></div>
+<div><b>2. 补款或减仓</b><p>标记价触线、保证金要求变化或融资不到账。</p></div>
+<div><b>3. 急卖遇到薄买盘</b><p>成交滑点扩大，部分卖单需要更低价格才能成交。</p></div>
+<div><b>4. 再触发其他账户</b><p>若价格冲击传入相关标记价，下一轮处置可能开始。</p></div>
+</div>
+<p class="pr-caption">第 4 步可能再次压低价格，回到第 1 步。循环是否继续，取决于仓位分布、补款能力、实际买盘和交易所处置机制；新的买方、及时到账的资金、分批减仓等也可能让它停下来。三万美元本身并不是全市场统一的“爆仓开关”。</p>
+
+<h3>先区分：局部成交插针，还是多个市场一起下探</h3>
+<p>一张 K 线上的最低成交价，不一定就是衍生品的强平判断价格。以 OKX 官方所述相关产品规则为例，强平检查使用<strong>标记价</strong>；它与最新成交价、指数价的角色不同。局部成交插针若没有让对应标记价触线，不能直接推断全市场同时强平；止损单是否触发、实际成交滑点则仍取决于订单设置和当时买盘。<a class="sup" href="#src-path-mark">[29]</a></p>
+<div class="pr-history">
+<div><span class="labelled">跨市场参考价的快速下跌</span><h3>2020 年 3 月：约一小时跌 22%</h3><p>Coin Metrics 的实时参考价记录：新加坡时间 3 月 12 日 18:00—19:00，约从 $7,300 到最低 $5,690，跌幅约 <strong>22.05%</strong>。新加坡时间 3 月 13 日 07:00—10:15 的另一段下探约从 $5,800 到 $3,900，跌幅约 <strong>32.76%</strong>。这是两个分开的起止窗口，不能把跌幅直接相加。<a class="sup" href="#src-path-history2020">[30]</a></p><p class="pr-caption">数据机构对历史价格的记录，支持“短时深跌确实发生过”；不构成本轮重演概率，也不证明随后股票下跌由 BTC 导致。</p></div>
+<div><span class="labelled">局部交易对的成交插针</span><h3>2024 年 3 月：一个市场的价格失真</h3><p>Kaiko 原报告记录：新加坡时间 3 月 19 日 06:43，BitMEX 的 BTC-USDT 交易对短暂到约 <strong>7,800 USDT/BTC</strong>，其他平台约为 $66,000。两者差异说明，孤立盘口的成交低点需要与跨所价格分开判断。<a class="sup" href="#src-path-history2024">[31]</a></p><p class="pr-caption">这里保留 Kaiko 的约数和交易对口径；没有把该价格当成全市场最低价，也没有据此断言所有合约标记价或强平结果。</p></div>
+</div>
+
+<h3>到三万美元后再下探，跨过的是哪些门槛？</h3>
+<p>以下先看<strong>固定美元保证金、线性多头、逐仓账户</strong>的简化边界：参考开仓价 $43,000，起始保证金为名义敞口的 1/杠杆倍数，维持保证金率假设为当前名义敞口的 <strong>0.5%</strong>，不追加资金。费用、资金费率和阶梯档位均未计入。这个 0.5% 是示例参数，<strong>不是本轮市场的实测保证金率</strong>。</p>
+<div class="tablewrap"><table class="pr-threshold-table"><thead><tr><th>起始杠杆</th><th>触线所需跌幅</th><th>对应标记价</th><th>从 $43,000 下探的示例</th></tr></thead><tbody><tr><td>20 倍</td><td class="num">4.52%</td><td class="num">$41,055</td><td>到 $30,000 前触线</td></tr><tr><td>10 倍</td><td class="num">9.55%</td><td class="num">$38,894</td><td>到 $30,000 前触线</td></tr><tr><td>5 倍</td><td class="num">19.60%</td><td class="num">$34,573</td><td>到 $30,000 前触线</td></tr><tr><td>3 倍</td><td class="num">33.00%</td><td class="num">$28,811</td><td>继续探到 $25,000 前触线</td></tr><tr><td>2 倍</td><td class="num">49.75%</td><td class="num">$21,608</td><td>继续探到 $20,000 前触线</td></tr></tbody></table></div>
+<p class="pr-caption">精确公式为 d = (1/L − m) / (1 − m)。表格描述账户权益恰好等于维持保证金要求的边界，并不保证实际会在该价成交。各仓位开仓价、追加保证金、抵押品和平台规则不同，不能据此估计现在有多少仓位会被强平。</p>
+<div class="pr-emphasis"><p><strong>即使后来反弹，途中也可能已经失去仓位。</strong>例如假设标记价走出 $43,000 → $30,000 → $38,000 的路径，最后相对起点仅跌 <strong>11.63%</strong>，途中却已跌 <strong>30.23%</strong>。上表的 5 倍示例会在下探途中触线；一旦被平掉，相应仓位就不能自动享有后续反弹。日收盘收益和 20 日回归都不能还原这段分钟级风险。</p></div>
+
+<h3>同一个低点，资金晚到账几个小时，缺口会差多少？</h3>
+<p>用上一节同样的 <strong>10 亿美元起始线性多头敞口</strong>，单独比较现金安排。初始自由现金为 <strong>0.5 亿美元</strong>，另<strong>假设</strong>第 2 小时到账 1 亿、第 24 小时再到账 1 亿。把价格按直线走向指定低点，只为隔离“完成跌幅的时间”这一变量。</p>
+<p class="pr-caption"><strong>付款时点也是模型假设：</strong>连续重估，并假设累计亏损立即需要付现；真实账户须按合同、平台与清算行的调用时间计算。这里不自动强平或缩仓，以便比较保持同一头寸所需要的资金；出现缺口意味着还需要临时资金或改变仓位，不能把这条未补款的路径当成真实可持续交易。</p>
+<figure class="pr-cash-figure" aria-labelledby="pr-cash-caption"><figcaption id="pr-cash-caption">把低点和完成下跌的时间放在一起看 <span class="tag scenario">纯假设算例</span></figcaption>
+<div class="pr-endpoint-controls" role="group" aria-label="选择假设低点"><button type="button" data-endpoint="30000" aria-pressed="true">低点 $30,000</button><button type="button" data-endpoint="25000" aria-pressed="false">低点 $25,000</button><button type="button" data-endpoint="20000" aria-pressed="false">低点 $20,000</button></div>
+<p class="pr-result-heading" id="pr-result-heading">$43,000 到 $30,000：总跌幅 30.23%；同一头寸终点亏损 3.02 亿美元</p>
+<div id="pr-cash-result" aria-live="polite"><div class="pr-cash-grid"><div class="pr-cash-row"><b>5分钟<small>累计现金来源 0.50 亿美元</small></b><div class="pr-cash-track" aria-hidden="true"><i style="--pr-w:50.465%"></i></div><strong>2.52<small>亿美元 · 最大缺口</small></strong></div><div class="pr-cash-row"><b>4小时<small>累计现金来源 1.50 亿美元</small></b><div class="pr-cash-track" aria-hidden="true"><i style="--pr-w:30.465%"></i></div><strong>1.52<small>亿美元 · 最大缺口</small></strong></div><div class="pr-cash-row"><b>48小时<small>累计现金来源 2.50 亿美元</small></b><div class="pr-cash-track" aria-hidden="true"><i style="--pr-w:10.465%"></i></div><strong>0.52<small>亿美元 · 最大缺口</small></strong></div></div></div>
+<p class="pr-caption">各条形使用相同刻度，满格代表 5 亿美元。条形表示冲击完成前、按本例付款假设出现的<strong>最大未覆盖资金需求</strong>，不把同一缺口逐时重复相加。融资在假定时间足额到账；改变资金到账时间、付款规则或提前减仓，结果也会改变。</p>
+<details class="technical"><summary>展开完整数字与融资假设</summary><div class="tablewrap"><table><thead><tr><th>假设低点</th><th>完成跌幅时间</th><th>固定头寸终点亏损</th><th>截至该时点现金来源</th><th>最大未覆盖需求</th></tr></thead><tbody><tr><td>$30,000</td><td>5分钟</td><td class="num">3.02</td><td class="num">0.50</td><td class="num">2.52</td></tr><tr><td>$30,000</td><td>4小时</td><td class="num">3.02</td><td class="num">1.50</td><td class="num">1.52</td></tr><tr><td>$30,000</td><td>48小时</td><td class="num">3.02</td><td class="num">2.50</td><td class="num">0.52</td></tr><tr><td>$25,000</td><td>5分钟</td><td class="num">4.19</td><td class="num">0.50</td><td class="num">3.69</td></tr><tr><td>$25,000</td><td>4小时</td><td class="num">4.19</td><td class="num">1.50</td><td class="num">2.69</td></tr><tr><td>$25,000</td><td>48小时</td><td class="num">4.19</td><td class="num">2.50</td><td class="num">1.69</td></tr><tr><td>$20,000</td><td>5分钟</td><td class="num">5.35</td><td class="num">0.50</td><td class="num">4.85</td></tr><tr><td>$20,000</td><td>4小时</td><td class="num">5.35</td><td class="num">1.50</td><td class="num">3.85</td></tr><tr><td>$20,000</td><td>48小时</td><td class="num">5.35</td><td class="num">2.50</td><td class="num">2.85</td></tr></tbody></table></div><p>金额单位：亿美元。现金来源包括初始自由现金与已到账的两笔假设融资，不包含被锁定的初始保证金。跌至 $30,000 的 48 小时算例在约第 23.82 小时后，也会在下一笔融资到账前短暂缺钱；模型检查到账前后，不能只看最终余额。后续资金到账不能抹去更早错过付款期限的事实。损益、亏损付款、融资和出售其他资产筹款分别属于不同环节，不能加成多份损失。</p></details>
+</figure>
+<div class="tablewrap"><table class="pr-price-table"><thead><tr><th>假设低点</th><th>相对 $43,000 总跌幅</th><th>相对 $30,000 继续跌</th></tr></thead><tbody><tr><td>$30,000</td><td class="num">−30.23%</td><td class="num">0.00%</td></tr><tr><td>$25,000</td><td class="num">−41.86%</td><td class="num">−16.67%</td></tr><tr><td>$20,000</td><td class="num">−53.49%</td><td class="num">−33.33%</td></tr></tbody></table></div>
+
+<details class="technical"><summary>为什么要把行情时钟与资金时钟分开？</summary><p>CME 官方安排自 2026 年 5 月 29 日起扩展加密期货和期权至 24/7 交易，仍设维护窗口；周末、假日交易的清算结算归下一营业日。Fedwire 也有营业日和付款截止时间。因此，“能交易”“已触发账户风控”“资金已完成交收”是不同状态，不能用一次盘中最低价直接替代每家机构的现金付款时间。其他美元支付渠道及链上转账并非都沿用 Fedwire 时间表。<a class="sup" href="#src-path-clock">[32]</a></p><p>保险基金、分批减仓和自动减仓等平台安排会改变损失如何处置，但不能据此保证在极端时刻总有足够买盘、所有仓位都按预期价格退出。需要核对具体平台、产品规则及可用资金，不能把一个平台的机制泛化到整个市场。<a class="sup" href="#src-path-liquidation-process">[33]</a></p></details>
+
+<h3>要判断是否升级为跨资产压力，下一步看什么</h3>
+<div class="tablewrap"><table class="facts"><thead><tr><th>要验证的环节</th><th>需要的证据</th></tr></thead><tbody>
+<tr><td>下探是否正在扩散</td><td>多个主要交易场所的指数价和标记价是否同步下移；固定美元订单的可成交深度、价差和滑点是否恶化。单一交易对插针不能替代这些数据。</td></tr>
+<tr><td>强平是否推动下一轮下跌</td><td>按时间、场所、合约和方向匹配的强平记录与仓位变化。未平仓量下降也可能来自主动平仓，美元名义量还会受价格变化影响，不能全部记为强平。</td></tr>
+<tr><td>现金是否真的来不及</td><td>保证金调用时间、可到账现金、融资额度、抵押折扣与转账状态。统一的实时账户分布目前尚未获得。</td></tr>
+<tr><td>是否已经传到股债金银</td><td>相关机构实际出售的共同持仓、筹款用途及外部市场承接能力。急需现金时其他资产也可能被出售，但不能由 BTC 跌幅直接推算它们的跌幅。</td></tr>
+</tbody></table></div>
+<p class="pr-emphasis"><strong>这次补充确认的是：尾部风险不仅取决于跌到哪里，还取决于最低价、抵达速度和补款窗口。</strong>现有日频回归无法排除分钟级连环强平；本节也没有掌握本轮全市场高频订单簿、真实保证金分布和共同持仓，因而不发布“三万美元必触发危机”或“再跌 30% 导致股市必跌多少”的概率与倍数。</p>
+</section>
+
 <section aria-labelledby="transmission" class="tx-section">
 <h2 id="transmission">新增专题：BTC 再跌 10%、20%、30%，影响落在哪里？</h2>
 <p class="tx-intro"><strong>越接近直接持币，损失越容易算清；若要形成被迫出售其他资产的流动性传导，需要核实现金缺口及实际交易。</strong>下面把持仓减值、补现金、可能卖出的资产和历史联动分开量化。几种金额描述不同环节，不能相加成“危机总损失”。</p>
@@ -241,6 +293,12 @@
 <li id="src-cme-margin"><a href="https://www.cmegroup.com/education/courses/introduction-to-futures/mark-to-market" target="_blank" rel="noopener noreferrer">CME：Mark-to-Market</a>；<a href="https://www.cmegroup.com/solutions/risk-management/financial-safeguards.html" target="_blank" rel="noopener noreferrer">CME：Financial Safeguards</a>。支持期货盈亏现金交收与初始保证金应区分的机制。10 亿美元敞口与 0.5 亿美元自由现金是本文设定，不是某个实际账户或全市场仓位。</li>
 <li id="src-nyfed-flows"><a href="https://libertystreeteconomics.newyorkfed.org/2024/03/stablecoins-and-crypto-shocks/" target="_blank" rel="noopener noreferrer">纽约联储 Liberty Street Economics：Stablecoins and Crypto Shocks</a>，2024-03-08。作者使用 2021-01 至 2023-03 数据，报告 BTC 日变化处于历史最差 5% 时不同稳定币类别随后八天的累计净流量反应；外部作者研究，本文未独立复现，不能将其改写为本轮现金赎回率。</li>
 <li id="src-ibit-redemptions"><a href="https://www.sec.gov/Archives/edgar/data/1980994/000143774926035539/ibit20260930_10q.htm" target="_blank" rel="noopener noreferrer">IBIT：2026-09-30 Form 10-Q</a>，Shares 申购赎回与 bitcoin activity 注释。授权参与者可以通过现金或 BTC 实物申赎；净流量、实际现金卖币和净值重估不能混用。</li>
+<li id="src-path-liquidity"><a href="https://www.fsb.org/2024/12/liquidity-preparedness-for-margin-and-collateral-calls-final-report/" target="_blank" rel="noopener noreferrer">FSB：Liquidity Preparedness for Margin and Collateral Calls</a>，2024-12-10；<a href="https://www.bis.org/publications/qr-202312/liquid-assets-ccps-and-systemic-liquidity-risks" target="_blank" rel="noopener noreferrer">BIS：Liquid assets at CCPs and systemic liquidity risks</a>，2023-12。支持保证金需求、到账准备和顺周期处置的机制，不能给出本轮 BTC 到股票的因果倍数。</li>
+<li id="src-path-mark"><a href="https://www.okx.com/en-us/help/forced-liquidation-faq" target="_blank" rel="noopener noreferrer">OKX：Forced liquidation FAQ</a>（页面更新 2026-10-05）；<a href="https://www.okx.com/help/setting-collateral-cryptocurrencies-in-multi-currency-account-mode" target="_blank" rel="noopener noreferrer">OKX：多币种账户抵押品设置</a>（页面更新 2026-08-27）。采用其所述相关产品的标记价判断、仓位档位与全仓抵押品分担风险的机制，不断言适用于所有平台或客户。本文 0.5% 维持保证金率另为假设。</li>
+<li id="src-path-history2020"><a href="https://coinmetrics.substack.com/p/coin-metrics-state-of-the-network-bf8" target="_blank" rel="noopener noreferrer">Coin Metrics：State of the Network Issue 43 — The BitMEX Liquidation Spiral</a>，2020-03-24。原始窗口为 3 月 12 日 10:00—11:00 UTC 和 12 日 23:00—13 日 02:15 UTC；本文转为新加坡时间。价格来自其自有实时参考价研究，未独立重建分钟数据，也未由停机与反弹的先后顺序推断因果。</li>
+<li id="src-path-history2024"><a href="https://25446524.fs1.hubspotusercontent-eu1.net/hubfs/25446524/Quarterly%20Report%20Q1%202024.pdf" target="_blank" rel="noopener noreferrer">Kaiko：Quarterly Market Report Q1 2024</a>，印刷第 12 页。其 2024-03-18 22:43 UTC 的 BitMEX BTC-USDT 插针约数为 7.8K，其他平台约 66K。引用数据机构原报告，不将单一交易对成交价推广为全市场或衍生品标记价。</li>
+<li id="src-path-clock"><a href="https://www.cmegroup.com/notices/electronic-trading/2026/05/20260504.html" target="_blank" rel="noopener noreferrer">CME Globex Notice：2026-05-04</a>，加密期货及期权扩至 24/7 的安排于 5 月 29 日 16:00 CT 起生效，保留周末维护与下一营业日清算结算安排；<a href="https://www.frbservices.org/resources/financial-services/wires/fedwire-funds-service-national-settlement-service-operating-hours/" target="_blank" rel="noopener noreferrer">Federal Reserve Financial Services：Fedwire Funds Service Operating Hours</a>。用于说明不同时钟，本文第 2/24 小时两笔到账不是这些机构的实际通用承诺。</li>
+<li id="src-path-liquidation-process"><a href="https://www.okx.com/en-gb/help/frequently-issues-of-contracts-for-compulsory-liquidation" target="_blank" rel="noopener noreferrer">OKX：How does liquidation work in futures trading?</a>（页面更新 2026-08-05）。逐仓/全仓计算、分批减仓、风险准备金和 ADL 各有适用条件；该页面也提示规则未必适用于所有客户。ADL 可以直接对手仓减仓，不应把其名义量一律视作新增市价卖单。</li>
 </ol></section>
 <footer><strong>刘秋君 · 投资研究</strong><p>本页可公开分享。正文、样式和图表自包含；可用页面上方“保存离线版”下载单个 HTML 文件，在浏览器打开后阅读。不同地区的网络可达性取决于运营商和平台线路。</p><p>阅读统计使用随机浏览器标识，记录页面、日期、粗粒度来源与阅读阶段，不在应用统计表保存 IP、完整来源网址或身份资料。遵从浏览器 DNT / GPC 选择；网络阻断、隐私设置、无痕或跨设备使用会影响统计。浏览器去重数不等于精确自然人数。统计后台仅供作者登录查看，统计失败不影响本文阅读。</p><p><a href="https://angieliuboom-rgb.github.io/ai-compute-cycle/btc-stress/">BTC 专题阅读入口（GitHub）</a> · <a href="https://btc-liquidity-stress.chalkytrail12.chatgpt.site/">海外备用入口</a> · <a href="#conclusion">回到开头</a></p></footer>
 </main></div><div class="toast" id="toast" role="status"></div>
@@ -281,6 +339,32 @@ var ticking=false;var progress=function(){ticking=false;var total=document.docum
   }
   document.querySelectorAll("[data-tx-decline]").forEach(function(button){button.addEventListener("click",function(){show(Number(button.dataset.txDecline));});});
 })();
+
+</script>
+<script type="application/json" id="published-path-risk-scenarios">[{"endpoint":30000,"decline_pct":30.23255813953488,"loss_e8":3.0232558139534884,"paths":[{"label":"5分钟","duration_hours":0.08333333333333333,"peak_gap_e8":2.5232558139534884,"cash_sources_e8":0.5},{"label":"4小时","duration_hours":4.0,"peak_gap_e8":1.5232558139534884,"cash_sources_e8":1.5},{"label":"48小时","duration_hours":48.0,"peak_gap_e8":0.5232558139534885,"cash_sources_e8":2.5}]},{"endpoint":25000,"decline_pct":41.860465116279066,"loss_e8":4.186046511627907,"paths":[{"label":"5分钟","duration_hours":0.08333333333333333,"peak_gap_e8":3.6860465116279078,"cash_sources_e8":0.5},{"label":"4小时","duration_hours":4.0,"peak_gap_e8":2.6860465116279073,"cash_sources_e8":1.5},{"label":"48小时","duration_hours":48.0,"peak_gap_e8":1.6860465116279078,"cash_sources_e8":2.5}]},{"endpoint":20000,"decline_pct":53.48837209302326,"loss_e8":5.348837209302326,"paths":[{"label":"5分钟","duration_hours":0.08333333333333333,"peak_gap_e8":4.848837209302326,"cash_sources_e8":0.5},{"label":"4小时","duration_hours":4.0,"peak_gap_e8":3.8488372093023258,"cash_sources_e8":1.5},{"label":"48小时","duration_hours":48.0,"peak_gap_e8":2.8488372093023258,"cash_sources_e8":2.5}]}]</script>
+<script>
+(function () {
+  "use strict";
+  var data = JSON.parse(document.getElementById("published-path-risk-scenarios").textContent);
+  var root = document.getElementById("pr-cash-result");
+  var heading = document.getElementById("pr-result-heading");
+  var money = function (value) { return Number(value).toFixed(2); };
+  var draw = function (endpoint) {
+    var row = data.find(function (item) { return item.endpoint === endpoint; });
+    if (!row) return;
+    heading.textContent = "$43,000 到 $" + endpoint.toLocaleString("en-US") + "：总跌幅 " + row.decline_pct.toFixed(2) + "%；同一头寸终点亏损 " + money(row.loss_e8) + " 亿美元";
+    root.innerHTML = '<div class="pr-cash-grid">' + row.paths.map(function (path) {
+      return '<div class="pr-cash-row"><b>' + path.label + '<small>累计现金来源 ' + money(path.cash_sources_e8) + ' 亿美元</small></b><div class="pr-cash-track" aria-hidden="true"><i style="--pr-w:' + (path.peak_gap_e8 / 5 * 100).toFixed(3) + '%"></i></div><strong>' + money(path.peak_gap_e8) + '<small>亿美元 · 最大缺口</small></strong></div>';
+    }).join("") + '</div>';
+    document.querySelectorAll(".pr-endpoint-controls button").forEach(function (button) {
+      button.setAttribute("aria-pressed", String(Number(button.dataset.endpoint) === endpoint));
+    });
+  };
+  document.querySelectorAll(".pr-endpoint-controls button").forEach(function (button) {
+    button.addEventListener("click", function () { draw(Number(button.dataset.endpoint)); });
+  });
+  draw(30000);
+}());
 
 </script>
 <script async src="../reader-stats.js" data-page="btc-stress"></script>
