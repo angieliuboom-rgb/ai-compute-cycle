@@ -2,10 +2,11 @@
   const script = document.currentScript;
   const page = script?.dataset.page;
   const publicSite = "https://ai-capex-cycle-lqj.chalkytrail12.chatgpt.site";
+  const btcSite = "https://btc-liquidity-stress.chalkytrail12.chatgpt.site";
   const githubSite = "https://angieliuboom-rgb.github.io";
   // Offline copies have no tracker. Automated checks and browser privacy signals opt out.
   if (!["main", "coreweave", "btc-stress"].includes(page) ||
-      ![publicSite, githubSite].includes(location.origin) ||
+      ![publicSite, btcSite, githubSite].includes(location.origin) ||
       navigator.webdriver || navigator.onLine === false ||
       navigator.globalPrivacyControl === true ||
       [navigator.doNotTrack, window.doNotTrack].some(value => /^(1|yes)$/i.test(value))) {
@@ -50,7 +51,7 @@
     } catch {
       return "direct";
     }
-    if (from.origin === publicSite ||
+    if (from.origin === publicSite || from.origin === btcSite ||
         (from.origin === githubSite && (from.pathname === "/" ||
          from.pathname === "/ai-compute-cycle" ||
          from.pathname.startsWith("/ai-compute-cycle/")))) return "internal";
