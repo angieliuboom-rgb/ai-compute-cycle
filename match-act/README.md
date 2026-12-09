@@ -24,6 +24,45 @@
 | 2031年12月18日 | 第五周年，该条失效。符合(j)(2)的既有义务与程序延续。 |
 
 
+## MATCH 年底能否成法？票数、市场报价与研究判断
+
+**我们估计，到美东 2026 年 12 月 31 日，MATCH 核心限制仍未成法的概率约为 40%。** 这里的“核心限制”指美国立法限制向中国全国销售特定半导体制造设备，或要求行政部门这样做。截至年底仍未成法，可能意味着谈判延期、整案受阻，或最终文本删弱了全国性限制。到了 2027 年，国会仍可用其他法案承载同类措施。[第 10323(c) 款原文](https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf#page=3875) · [MATCH 合约结算规则](https://gamma-api.polymarket.com/events/slug/china-chip-manufacturing-export-restrictions-match-act-become-law-byptptpt)
+
+### 国会投过哪些票？
+
+| 日期及表决对象 | 唱名结果 | 这次表决说明什么 |
+|---|---|---|
+| 4 月 22 日，众院外交委员会审议 MATCH 替代稿 | **36 票赞成、8 票反对，赞成占 81.8%**。共和党 24 比 1，民主党 12 比 7。 | 设备管制在两党委员中都有支持者。分母是实际投票的 44 名委员。[委员会逐名票单](https://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote022-20260422.pdf) |
+| 7 月 22 日，众院表决旧版国防授权案 H.R.8800 | **216 票赞成、212 票反对，赞成占 50.5%**。共和党 209 比 7，民主党 6 比 205，另有 1 名独立议员赞成。 | 按当日出席情况，两名赞成者若改投反对，就会以 214 比 214 平票而失败。十二月协商稿还要重新争取多数。[众院唱名记录](https://clerk.house.gov/Votes/2026278) |
+| 7 月 14 日，参院就启动审议旧版国防授权案 S.4784 的动议表决是否结束辩论 | **50 票赞成、46 票反对、4 人未投**，离当时所需的 60 票差 10 票。 | 共同提出 MATCH 的舒默和金安迪都对这次程序动议投了反对票。议员可以支持设备限制，同时反对推进承载它的国防方案。[参院唱名记录](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00195.htm) · [MATCH 跨党提案声明](https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-and-senators-kim-ricketts-risch-introduce-match-act-to-level-the-global-playing-field-for-us-tech) |
+
+十二月还需争取多少票？众院现有共和党 218 席、民主党 213 席、独立议员 1 席。若 432 人全部投赞成或反对票，普通表决须取得 **217 票**，缺席会改变分母。参院有 53 名共和党人。若需走通常的终止辩论程序，即使 53 人全数支持，也要再争取 **7 票**。若共和党只有 50 人支持，就要再争取 **10 票**。参院最终通过法案通常只需简单多数。截至本次更新，尚未查到针对十二月终稿的可靠逐名承诺票数。[12 月 8 日众院名册](https://clerk.house.gov/evs/2026/roll341.xml) · [参院党派席位](https://www.senate.gov/about/parties-leadership/party-division.shtml) · [参院终止辩论程序](https://www.senate.gov/about/powers-procedures/filibusters-cloture/overview.htm)
+
+### Polymarket 的报价
+
+下表记录 **2026 年 12 月 9 日 10:43（新加坡时间）** 的订单簿。买价和卖价分别是 YES 的最高买入报价和最低卖出报价。用两者中点估算市场定价，再取补数得到“未按期成法”。各合约的截止时刻均为所列日期的美东时间 23:59。
+
+| 合约及截止日 | YES 买价／卖价 | YES 中点 | 未按期成法的隐含概率 | 累计成交额 |
+|---|---:|---:|---:|---:|
+| **2026 年 12 月 31 日**前，FY2027 国防授权法案成法 | 62¢／67¢ | 64.5% | **35.5%** | 约 1,973 美元 |
+| **2027 年 6 月 30 日**前，符合 MATCH 定义的设备限制成法 | 76¢／86¢ | 81.0% | **19.0%** | 约 2,866 美元 |
+| **2027 年 12 月 31 日**前，符合 MATCH 定义的设备限制成法 | 76¢／83¢ | 79.5% | **20.5%** | 约 1,593 美元 |
+
+第一行看整部国防授权法案，只要符合国防授权条件即可结算为 YES，条文可以删去 MATCH。本次检索没有找到直接对应 **2026 年底 MATCH 成法**的盘口。后两行直接看设备限制，独立立法或并入其他法案均可。仅针对个别厂区、仅要求提交报告、只授权而未强制实施限制，或单凭行政命令，都不足以结算为 YES。符合条件的法律一旦成法即可计入，具体许可何时生效另算。[国防授权法案盘口及规则](https://gamma-api.polymarket.com/events/slug/fy2027-ndaa-becomes-law-by-december-31-2026) · [MATCH 盘口及规则](https://gamma-api.polymarket.com/events/slug/china-chip-manufacturing-export-restrictions-match-act-become-law-byptptpt)
+
+**2027 年两档都是累计口径。** 若 2026 年 12 月已经成法，明年两档均可满足。若今年错过，新一届国会仍可推动同类限制。六月前成法必然也在十二月前成法，但六月盘口中点高出 1.5 个百分点。这一差异小于两档各自 10 美分和 7 美分的买卖价差，两个合约合计成交也只有约 4,459 美元。把二者相减无法可靠估算 2027 年下半年新增的成法概率。平台的背景解读是 11 月 28 日更新的实验性 AI 摘要，早于十二月协商稿，页面没有对终稿逐名点票。[Polymarket 事件页及背景说明](https://polymarket.com/event/china-chip-manufacturing-export-restrictions-match-act-become-law-byptptpt)
+
+### 我们怎样估计 2026 年底的概率？
+
+我们取整案在 2026 年底前成法的盘口中点 **64.5%** 为起点，给两种路径分别设定条件概率。
+
+- **若整案年底成法，我们估计有 90% 的概率同期保留 MATCH 核心限制。** 第 10323 条已进入两院协商稿，参院银行委员会主席蒂姆·斯科特也已同意将相关条款纳入。90% 是我们对最后删改风险的判断。[协商稿第 10323 条](https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf#page=3870) · [彭博对谈判的报道](https://bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs)
+- **若整案错过年底，我们估计 MATCH 在同一截止日前经其他立法途径成法的概率为 5%。** 眼下主要路径仍是国防授权案，另找载体还要在剩余会期取得两院同意。5% 也是研究假设。[众院本周议程](https://docs.house.gov/floor/Default.aspx?date=2026-12-07)
+
+两条路径合计，**年底成法概率 = 64.5% × 90% ＋ 35.5% × 5% ≈ 60%，未成法约 40%**。其中约 34 个百分点来自整案来不及成法、其他途径也未成功，约 6 个百分点来自整案成法但核心设备限制未保留。把整案成法概率分别改为 55% 和 75%，保持两个条件假设不变，未成法概率分别约为 48% 和 31%。因此我们把**约 30%–50%**作为情景分析范围。
+
+**我们对 2027 年的判断**是，年底延期会把问题带到下一届国会，仍有机会换载体通过。我们对今年的 40% 估算不能直接延伸一年。表中明年的 19.0% 和 20.5% 均来自市场报价。对新一届国会的支持票，仍须等到具体提案和议员表态才能重新估计。接下来，若参院出现足以跨过程序门槛的跨党支持，第 10323(c)(1)(A) 的强制性全国管制文字也获保留，我们会下调今年的未成法概率。若国会只推进临时拨款、继续推迟国防授权案，则首先上调延期风险。对产业而言，延期改变设备订单受影响的时间，删去全国性条款则会改变受限市场的范围。[参院程序表决](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00195.htm) · [强制性设备管制条款](https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf#page=3875)
+
 ## 判断一笔交易，先问三个问题
 
 **一台设备属于哪一层管制？** 草案设了两条路径。第一条按目的国管理少数关键设备。第二条看具体厂区的制程、控制关系和既有管制，进入这类设施的“适用物项”可比关键设备目录广得多。即使某种设备未被列入第一条，也要再看第二条。**交易究竟是什么？** 出口、再出口、境内转移、原地维修和整机更换各有条款。**与现状相比新增多少？** 美国已有半导体设备出口管制和特定外国直接产品规则，日本、荷兰也已对部分设备实行出口许可。只有新旧规则间的差额，才是 MATCH 的增量。[美国商务部既有措施](https://www.bis.gov/press-release/commerce-strengthens-export-controls-restrict-chinas-capability-produce-advanced-semiconductors-military) · [荷兰既有许可安排](https://www.government.nl/latest/news/2025/01/15/klever-export-controls-on-advanced-semiconductor-manufacturing-equipment-to-be-tightened) · [日本经产省](https://www.meti.go.jp/report/tsuhaku2024/2024honbun/i2120000.html)
