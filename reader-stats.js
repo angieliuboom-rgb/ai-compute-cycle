@@ -5,7 +5,7 @@
   const btcSite = "https://btc-liquidity-stress.chalkytrail12.chatgpt.site";
   const githubSite = "https://angieliuboom-rgb.github.io";
   // Offline copies have no tracker. Automated checks and browser privacy signals opt out.
-  if (!["main", "coreweave", "btc-stress"].includes(page) ||
+  if (!["main", "coreweave", "btc-stress", "match-act"].includes(page) ||
       ![publicSite, btcSite, githubSite].includes(location.origin) ||
       navigator.webdriver || navigator.onLine === false ||
       navigator.globalPrivacyControl === true ||
