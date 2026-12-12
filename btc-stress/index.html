@@ -36,6 +36,27 @@
 @media(max-width:660px){.pr-loop,.pr-history{grid-template-columns:1fr}.pr-loop>div{padding:15px}.pr-history{gap:17px}.pr-history h3{font-size:19px}.pr-cash-row{grid-template-columns:minmax(80px,1fr) 95px;gap:5px 13px}.pr-cash-row strong{grid-column:2;grid-row:1;font-size:21px}.pr-cash-track{grid-row:2;grid-column:1/-1;height:13px;margin-top:5px}.pr-cash-row b{font-size:16px}.pr-emphasis{padding:14px 15px}.pr-result-heading{font-size:16px}.pr-cash-figure{padding:18px 14px}.pr-endpoint-controls button{padding:8px 10px}.pr-caption{font-size:14px}}
 @media print{.pr-endpoint-controls{display:none!important}.pr-loop,.pr-history{grid-template-columns:1fr 1fr}.pr-loop p,.pr-history p,.pr-caption{font-size:9pt}.pr-cash-row{grid-template-columns:1fr 2fr 1fr}.pr-cash-row b,.pr-cash-row small{font-size:9pt}.pr-cash-row strong{font-size:14pt}}
 
+
+#update-2026-12-12{scroll-margin-top:20px;text-wrap:pretty}
+.review1212{margin:14px 0 21px;padding:14px 18px;border-left:3px solid var(--accent);background:#edf3ec;color:var(--ink)}
+.review1212 strong{color:var(--ink)}
+.review-history{margin:30px 0 0;font-size:13px;color:var(--muted)}
+.review-history + h2{margin-top:9px}
+.tablewrap.report1212 td,.tablewrap.report1212 th{vertical-align:top;line-height:1.7}
+.report1212 .total1212 td{background:#e7f1e9;color:var(--ink);font-weight:600}
+.report1212.num1212 td:not(:first-child){white-space:nowrap}
+.report1212.txt1212 td:first-child{width:19%;font-weight:600}
+.report1212.txt1212 td:nth-child(2){width:34%}
+@media screen and (max-width:690px){
+.review1212{padding:12px 14px}
+.tablewrap.report1212 table,.tablewrap.report1212 tbody{display:block;min-width:0;width:100%}
+.tablewrap.report1212 thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.tablewrap.report1212 tr{display:block;padding:10px 0;border-block-end:1px solid var(--line)}
+.tablewrap.report1212 td,.tablewrap.report1212 td:first-child,.tablewrap.report1212 td:nth-child(2){display:block;border:0;width:100%;min-width:0;text-align:left!important;padding:4px 9px;line-height:1.65;font-size:14px;white-space:normal}
+.tablewrap.report1212 td:first-child{font-weight:650;color:var(--ink);background:#e6eee6}
+.tablewrap.report1212 td:not(:first-child):before{content:attr(data-col);display:block;color:var(--muted);font-size:12px;line-height:1.7}
+.tablewrap.report1212.num1212 td:not(:first-child){display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;column-gap:4px}
+}
 </style>
 </head>
 <body>
@@ -44,15 +65,96 @@
 <div class="kicker">BTC LIQUIDITY RESEARCH · 独立专题</div>
 <h1>BTC 极端下跌<span>会怎样传到其他<br>金融资产？</span></h1>
 <p class="dek">BTC 若短时跌到三万美元并继续下探，插针和连环强平怎样放大压力？把价格低点、补款时间和其他资产的传导分开核验。</p>
-<p class="byline">作者　刘秋君　｜　观察日：2026 年 12 月 5 日（新加坡时间，SGT / UTC+8）<br>研究版本 v1.3 · 新增短时插针与连环强平 · 路径机制复核 22:52 SGT<br>行情观察沿用文中时点（本轮复核 22:22 SGT），未刷新为实时行情<br>43,000 美元为固定情景参考价，页面不提供实时行情　｜　<a href="#update-2026-12-11">12 月 11 日更新</a></p>
+<p class="byline">作者　刘秋君　｜　初版观察日 2026 年 12 月 5 日（新加坡时间，SGT / UTC+8）<br>研究版本 v1.3 · 新增短时插针与连环强平 · 路径机制复核 22:52 SGT<br>行情观察沿用文中时点（本轮复核 22:22 SGT），未刷新为实时行情<br>43,000 美元为固定情景参考价，页面不提供实时行情　｜　<a href="#update-2026-12-12">12 月 12 日更新</a></p>
 <div class="actions"><a class="primary" href="#path-risk">看插针与连环强平</a><a href="#transmission">查看跨资产量化</a><button type="button" id="share">分享本专题</button><button type="button" id="download">保存离线版</button></div>
 </div></header>
 <div class="layout">
-<aside><nav aria-label="桌面报告目录"><p class="label">阅读路径</p><a href="#update-2026-12-11">12 月 11 日更新</a><a href="#conclusion">核心判断</a><a href="#path-risk">新增：插针与连环强平</a><a href="#transmission">跌幅与跨资产传导</a><a href="#validation">历史现金链条</a><a href="#history">历史跨资产对照</a><a href="#stocktests">原有 SOX 稳健性检验</a><a href="#observed">本轮已观察事实</a><a href="#prices">BTC 价格压力</a><a href="#reserves">黄金与储备缓冲</a><a href="#redemptions">稳定币现金赎回</a><a href="#security">量子安全与归因</a><a href="#signals">判断升级条件</a><a href="#method">方法与数据边界</a><a href="#sources">资料来源</a><small>事实、历史快照与情景假设<br>在文中分别标明。<br><br>正文无需登录。<br>统计失败不影响阅读。</small></nav></aside>
+<aside><nav aria-label="桌面报告目录"><p class="label">阅读路径</p><a href="#update-2026-12-12">12 月 12 日更新</a><a href="#update-2026-12-11">12 月 11 日更新</a><a href="#conclusion">核心判断</a><a href="#path-risk">新增：插针与连环强平</a><a href="#transmission">跌幅与跨资产传导</a><a href="#validation">历史现金链条</a><a href="#history">历史跨资产对照</a><a href="#stocktests">原有 SOX 稳健性检验</a><a href="#observed">本轮已观察事实</a><a href="#prices">BTC 价格压力</a><a href="#reserves">黄金与储备缓冲</a><a href="#redemptions">稳定币现金赎回</a><a href="#security">量子安全与归因</a><a href="#signals">判断升级条件</a><a href="#method">方法与数据边界</a><a href="#sources">资料来源</a><small>事实、历史快照与情景假设<br>在文中分别标明。<br><br>正文无需登录。<br>统计失败不影响阅读。</small></nav></aside>
 <main>
-<details class="mobile-toc"><summary>报告目录 · 跳到关心的问题</summary><nav aria-label="手机报告目录"><a href="#update-2026-12-11">12 月 11 日更新</a><a href="#conclusion">核心判断</a><a href="#path-risk">新增：插针与连环强平</a><a href="#transmission">跌幅与跨资产传导</a><a href="#validation">历史现金链条</a><a href="#history">历史跨资产对照</a><a href="#stocktests">原有 SOX 稳健性检验</a><a href="#observed">本轮已观察事实</a><a href="#prices">BTC 价格压力</a><a href="#reserves">黄金与储备缓冲</a><a href="#redemptions">稳定币现金赎回</a><a href="#security">量子安全与归因</a><a href="#signals">判断升级条件</a><a href="#method">方法与数据边界</a><a href="#sources">资料来源</a></nav></details>
+<details class="mobile-toc"><summary>报告目录 · 跳到关心的问题</summary><nav aria-label="手机报告目录"><a href="#update-2026-12-12">12 月 12 日更新</a><a href="#update-2026-12-11">12 月 11 日更新</a><a href="#conclusion">核心判断</a><a href="#path-risk">新增：插针与连环强平</a><a href="#transmission">跌幅与跨资产传导</a><a href="#validation">历史现金链条</a><a href="#history">历史跨资产对照</a><a href="#stocktests">原有 SOX 稳健性检验</a><a href="#observed">本轮已观察事实</a><a href="#prices">BTC 价格压力</a><a href="#reserves">黄金与储备缓冲</a><a href="#redemptions">稳定币现金赎回</a><a href="#security">量子安全与归因</a><a href="#signals">判断升级条件</a><a href="#method">方法与数据边界</a><a href="#sources">资料来源</a></nav></details>
 <article id="report-body">
 <section aria-labelledby="conclusion">
+<h2 id="update-2026-12-12">12 月 12 日更新｜连续三天净流入，买盘有多广？</h2>
+<p class="review1212"><strong>下调对美国现货 BTC ETF 买盘广度的判断。跨资产被迫卖出的证据仍不充分。</strong> 上期看到三天合计净流入 8.093 亿美元。拆到产品层面，单只基金 FBTC 贡献了其中 95.0% 的净额。12 月 10 日它转为净流出，其余产品合计近乎持平。资金集中在少数产品，未必代表整体现货市场只剩少数买家。</p>
+<h3>把最大一笔资金拿掉再看</h3>
+<p>按<a href="https://farside.co.uk/bitcoin-etf-flow-all-data/">美国现货 BTC ETF 流量全表</a>复算，单位为百万美元，按美国交易日记录。正号表示净流入，最后一列只数当日净流量为正的产品。</p>
+<div aria-label="12 月 全部净额" class="tablewrap report1212 num1212" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">12 月</th>
+<th scope="col" style="text-align:right">全部净额</th>
+<th scope="col" style="text-align:right">其中 FBTC</th>
+<th scope="col" style="text-align:right">其余合计</th>
+<th scope="col" style="text-align:right">净流入产品数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="12 月">7 日</td>
+<td data-col="全部净额" style="text-align:right">+214.0</td>
+<td data-col="其中 FBTC" style="text-align:right">+340.4</td>
+<td data-col="其余合计" style="text-align:right">−126.4</td>
+<td data-col="净流入产品数" style="text-align:right">3 / 12</td>
+</tr>
+<tr>
+<td data-col="12 月">8 日</td>
+<td data-col="全部净额" style="text-align:right">+418.2</td>
+<td data-col="其中 FBTC" style="text-align:right">+298.2</td>
+<td data-col="其余合计" style="text-align:right">+120.0</td>
+<td data-col="净流入产品数" style="text-align:right">2 / 12</td>
+</tr>
+<tr>
+<td data-col="12 月">9 日</td>
+<td data-col="全部净额" style="text-align:right">+177.1</td>
+<td data-col="其中 FBTC" style="text-align:right">+130.1</td>
+<td data-col="其余合计" style="text-align:right">+47.0</td>
+<td data-col="净流入产品数" style="text-align:right">2 / 12</td>
+</tr>
+<tr class="total1212">
+<td data-col="12 月"><strong>7 至 9 日</strong></td>
+<td data-col="全部净额" style="text-align:right"><strong>+809.3</strong></td>
+<td data-col="其中 FBTC" style="text-align:right"><strong>+768.7</strong></td>
+<td data-col="其余合计" style="text-align:right"><strong>+40.6</strong></td>
+<td data-col="净流入产品数" style="text-align:right">—</td>
+</tr>
+<tr>
+<td data-col="12 月">10 日</td>
+<td data-col="全部净额" style="text-align:right">−40.8</td>
+<td data-col="其中 FBTC" style="text-align:right">−41.2</td>
+<td data-col="其余合计" style="text-align:right">+0.4</td>
+<td data-col="净流入产品数" style="text-align:right">4 / 12</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>金额和广度可以反向变化。</strong> 7 日整体净流入，剔除 FBTC 后反而净流出。10 日整体净流出，却有四只产品净流入。95.0% 是 768.7 除以 809.3，分母已抵消其他产品的流出。它不能衡量买家人数，也不能告诉我们没有这只基金时币价会怎样。</p>
+<p>截至新加坡时间 12 月 12 日中午，<a href="https://farside.co.uk/btc/">11 日表中 IBIT 与 BRRR 两栏</a>仍为短横线。已列数据合计净流出 1.214 亿美元。两栏不能按零处理，暂不据此判断全周最终净额。</p>
+<h3>跌得快，什么时候才会传到其他资产？</h3>
+<p>按 <a href="https://fred.stlouisfed.org/series/CBBTCUSD">Coinbase 美西 17 时价格</a>，BTC 从 8 日的 50,438.99 美元跌到 9 日的 46,884.03 美元，跌幅 7.05%，11 日报 47,242.56 美元。<a href="https://fred.stlouisfed.org/series/SP500">标普 500</a>在 9 日接近平收，10 日下跌 2.91%。两组数据每日取价相差四小时，期间还有<a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">美联储加息 25 个基点</a>。先后次序不足以证明卖币引发卖股。</p>
+<div aria-label="12 月 9 日至 10 日 新证据" class="tablewrap report1212 txt1212" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">12 月 9 日至 10 日</th>
+<th scope="col">新证据</th>
+<th scope="col">如何影响判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="12 月 9 日至 10 日">隔夜融资</td>
+<td data-col="新证据"><a href="https://fred.stlouisfed.org/series/SOFR">SOFR</a> 从 3.91% 到 4.15%，<a href="https://fred.stlouisfed.org/series/EFFR">有效联邦基金利率</a>从 3.89% 到 4.14%</td>
+<td data-col="如何影响判断">两者之差由 2 个基点收至 1 个。绝对利率随加息上行，暂未看到这一相对融资成本同步跳升</td>
+</tr>
+<tr>
+<td data-col="12 月 9 日至 10 日">信用风险</td>
+<td data-col="新证据"><a href="https://fred.stlouisfed.org/series/BAMLH0A0HYM2">美国高收益债利差</a>由 365 扩至 376 个基点</td>
+<td data-col="如何影响判断">信用风险升温值得跟踪。平均利差看不到具体账户的保证金缺口</td>
+</tr>
+</tbody>
+</table></div>
+<p>沿用原文 <strong>43,000 美元</strong>的固定压力测试参考价。另用本次 7.05% 的跌幅演算，假设 10 亿美元线性期货多头的结算跌幅等于现货、持仓不变且不追加其他保证金，结算应付约 7,050 万美元。可动用现金若只有 5,000 万美元，缺口约 2,050 万美元。只要同额对冲款在付款期限前到账，缺口就归零。<strong>是否要卖出其他资产，关键还在于两笔钱谁先到账。</strong> 这是情景测算，未确认发生了同等规模的强制出售。</p>
+<p>技术层面也有推进。12 月 7 日出现<a href="https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338">密码学升级设计</a>，<a href="https://bitcoinops.org/en/newsletters/2026/12/11/">11 日技术周报</a>记录了讨论。方案仍待审查和采纳，目前没有据此认定比特币已遭破解或迁移已完成的依据。</p>
+<p><strong>下一次如何改判。</strong> 等 11 日缺项补齐，再观察随后三个完整美股交易日。若逐日剔除最大净流入产品后其余产品仍持续净流入，且净流入产品数增多，再上调承接广度。若多只产品持续流出，继续核对稳定币折价与实际兑付、交易对手追缴保证金、同一持有人限时出售其他资产的记录。只有股币同跌时，仍保留共同宏观冲击这一解释。</p>
+<p class="review-history">往期记录　·　以下保留各次判断和当时数据。<a href="#update-2026-12-12">回到 12 月 12 日更新 ↑</a></p>
 <h2 id="update-2026-12-11">12 月 11 日更新｜加息后币价走低，现货 ETF 仍有流入</h2>
 <p><strong>12 月 9 日美联储上调联邦基金目标区间 25 个基点至 4.00%–4.25%。</strong> 决议公布前后，比特币一度回到 5 万美元上方，随后在 12 月 10 日跌破 4.8 万美元。这段是公开市场观察，价格变化同时受其他消息和仓位影响。<a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">美联储决议</a> · <a href="https://bitcoinmagazine.com/news/bitcoin-price-falls-below-48000">12 月 10 日行情报道</a></p>
 <div aria-label="最新研究数据" class="tablewrap" role="region" tabindex="0"><table>

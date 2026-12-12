@@ -1,10 +1,45 @@
 # MATCH 法案如何影响芯片设备交付与维修？
 
-刘秋君 · 2026 年 12 月 9 日初版 · 12 月 11 日更新　｜　[阅读网页版](https://angieliuboom-rgb.github.io/ai-compute-cycle/match-act/)　｜　[第 10323 条英文原页，共 20 页](section-10323.pdf)
+刘秋君 · 2026 年 12 月 9 日初版 · 12 月 12 日更新　｜　[阅读网页版](https://angieliuboom-rgb.github.io/ai-compute-cycle/match-act/)　｜　[第 10323 条英文原页，共 20 页](section-10323.pdf)
 
 同一台浸没式光刻机，交付给新建晶圆厂、在符合例外条件的外资老厂接受校准、因故障整机更换，可能面对三种不同的许可判断。美东 12 月 8 日公布的众院国防授权案 H.R.11244 与参院谈判稿均纳入 MATCH 的设备管制机制。**两稿第 10323 条文字一致，整案仍待两院通过同一版本。** [众院稿第 10323 条](https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf#page=3870) · [参院稿第 10323 条](https://www.armed-services.senate.gov/imo/media/doc/fy27_ndaa_text.pdf#page=3466)
 
 > 如果这版成法，运往关注国的关键设备原则上从严审批，运往指定设施的适用物项面临更广的禁止转移规定。维保单列为许可事项，条文没有为所有维修设定拒批推定。**新机影响扩产，维修影响现有产线能否持续开工**，两项需要分别验证。[交付条款](https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf#page=3875) · [国别许可定义](https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf#page=3885)
+
+## 12 月 12 日更新｜年底成法预期下调，明年判断暂时不变
+
+**按上期相同假设，预计 MATCH 核心限制到 2026 年底仍未成法的概率由 56.8% 升至 62.3%。** 这次变的是年度国防授权案的市场报价。尚无新表决证明设备条款已被删除，也没有足够证据据此下调明年的判断。原厂是否继续维修，还要看具体设施、设备与许可证。
+
+### 最新盘口与研究估算
+
+Polymarket 的三张合约分开读。表内是 12 月 12 日的新加坡时间快照，合约截至所列日期美东 23:59。YES 中点取最优买卖报价的平均值，未成法一栏取其补数，两者均不保证能按该价格成交。
+
+| 合约与截止时间 | YES 买价／卖价 | YES 中点，11 日 → 12 日 | 12 日未成法隐含概率 |
+|---|---:|---:|---:|
+| [FY2027 国防授权整案](https://gamma-api.polymarket.com/events/slug/fy2027-ndaa-becomes-law-by-december-31-2026) · 2026 年底 | 38¢／39¢ | 45.0% → **38.5%** | 61.5% |
+| [设备限制](https://gamma-api.polymarket.com/events/slug/china-chip-manufacturing-export-restrictions-match-act-become-law-byptptpt) · 2027 年 6 月底 | 66¢／84¢ | 74.5% → **75.0%** | 25.0% |
+| [设备限制](https://gamma-api.polymarket.com/events/slug/china-chip-manufacturing-export-restrictions-match-act-become-law-byptptpt) · 2027 年底 | 65¢／90¢ | 78.5% → **77.5%** | 22.5% |
+
+整案报价的接口更新时间为 12:19:51，设备两档为 12:23:51。明年的合约要求法律对向中国全国销售半导体制造设备作出限制，或强制行政部门实施限制。仅针对个别公司、设施或用途，仅要求研究、只授予酌处权或只有行政行动都不够。满足条件的法律颁布即可，不必等到正式执行。两档买卖价差分别为 18¢、25¢，中点的小幅变化不足以支持改判。
+
+**我们的条件估算。** 沿用 12 月 11 日的两项假设。若整案年内成法，核心限制保留的概率取 90%。若整案未在年内成法，核心限制通过其他法案落地的概率取 5%。本次测得年底仍未成法的概率为 **1 −（38.5% × 90% ＋ 61.5% × 5%）＝ 62.275%**。只把整案输入上下调 10 个百分点，结果约为 54% 至 71%。这项估算借用了市场报价，不能当作一份独立民调或另一张合约。若新版改变条文，就要重估条件本身。
+
+### 还差几票，下一场会议决定什么？
+
+[12 月 10 日第 351 号唱名表决](https://clerk.house.gov/Votes/2026351)以 197 比 224 否决国防授权案和另一项情报法案的审议规则，赞成占有效赞反票的 46.8%。其中共和党 196 票赞成、14 票反对、8 人未投。民主党 210 票反对、3 人未投。另有独立议员 1 票赞成。该次表决没有单独问议员是否支持第 10323 条。
+
+| 假设其他投票选择不变 | 赞成对反对 | 过半需要什么 |
+|---|---:|---|
+| 维持原有 421 张赞反票 | 197 对 224 | 14 人由反对转赞成，变为 211 对 210 |
+| 另有 8 名未投票的共和党议员全部投赞成 | 205 对 224 | 仍需 10 人转票，变为 215 对 214 |
+
+[规则委员会](https://rules.house.gov/media/announcement/meeting-announcement-december-14-2026)排定美东 12 月 14 日 16:00、新加坡 **12 月 15 日 05:00** 审议规则。先看议题是否仍捆绑、新规则能否获全院采纳，再看[两院是否通过同一整案文本](https://rules.house.gov/bill/119/NDAA-FY-27)及总统阶段。上表只说明上次表决的算术差距，无法据此预测下次投票。
+
+### 如果延到明年，哪部分需求最容易落空？
+
+现稿[第 10323 条第 (c) 款](https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf#page=3875)涉及覆盖设施内适用物项的服务许可。[发规期限](https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf#page=3877)从成法起算 150 日，符合条件时可一次延长至多 90 日。盟友措施经联合认证覆盖实质内容后，[部分延伸措施可调整](https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf#page=3881)。不能据此推定维修普遍豁免，也不能把签署日当作普遍停修日。既有管制继续独立适用。
+
+**先下调依赖短期断供的备货增量。** 存量维修要比较同工艺、同机龄、原厂支持不同的两组设备。原厂照常维修时，第三方换件仍通过验收并持续复购，才更支持长期替代。新线还要看验收总量。若原计划验收 100 台、国产占 30%，延期后只验收 75 台，即使国产占比升到 40%，国产仍只交付 30 台。若还需让价或加派工程师，利润可能下降。
 
 ## 12 月 11 日更新｜众院审议规则受阻，第 10323 条仍在两稿
 
@@ -16,7 +51,7 @@
 | **众院下一步** | 规则委员会定于 **美东 12 月 14 日 16:00（新加坡 12 月 15 日 05:00）** 再审规则。会后还需核对新版规则及全院排期，最终表决日期待定。[规则委员会公告](https://rules.house.gov/media/announcement/meeting-announcement-december-14-2026) |
 | **参院及拨款** | 参院 **45 比 50** 的表决是对 H.R.2913 这一拨款载体停止辩论的程序动议。接下来另排临时拨款案 H.R.1520。第 10323 条的 90、120、150 日仍待最终文本成法才起算。[参院 12 月 9 日议程与结果](https://www.senate.gov/legislative/LIS/floor_activity/12_09_2026_Senate_Floor.htm) · [参院议程](https://www.periodicalpress.senate.gov/) |
 
-### 最新盘口与研究估算
+### 12 月 11 日盘口与研究估算
 
 以下为 Polymarket API 在新加坡时间 **12 月 11 日 12:11** 的报价快照。把 YES 买卖报价取中点，再取补数得到未成法的隐含概率。每档截止均为所列日期美东 23:59。
 
@@ -67,7 +102,7 @@
 
 ## MATCH 年底能否成法？票数、市场报价与研究判断
 
-**以下是 12 月 9 日的初版票数、盘口和研究估计。** 当时估计 MATCH 核心限制年底仍未成法约 40%。12 月 11 日重算约 57%，见[最新盘口与研究估算](https://angieliuboom-rgb.github.io/ai-compute-cycle/match-act/#latest-market-prices)。 这里的“核心限制”指美国立法限制向中国全国销售特定半导体制造设备，或要求行政部门这样做。截至年底仍未成法，可能意味着谈判延期、整案受阻，或最终文本删弱了全国性限制。到了 2027 年，国会仍可用其他法案承载同类措施。[第 10323(c) 款原文](https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf#page=3875) · [MATCH 合约结算规则](https://gamma-api.polymarket.com/events/slug/china-chip-manufacturing-export-restrictions-match-act-become-law-byptptpt)
+**以下是 12 月 9 日的初版票数、盘口和研究估计。** 当时估计 MATCH 核心限制年底仍未成法约 40%。12 月 11 日重算约 57%，12 月 12 日约 62%，见[最新盘口与研究估算](https://angieliuboom-rgb.github.io/ai-compute-cycle/match-act/#latest-market-prices)。 这里的“核心限制”指美国立法限制向中国全国销售特定半导体制造设备，或要求行政部门这样做。截至年底仍未成法，可能意味着谈判延期、整案受阻，或最终文本删弱了全国性限制。到了 2027 年，国会仍可用其他法案承载同类措施。[第 10323(c) 款原文](https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf#page=3875) · [MATCH 合约结算规则](https://gamma-api.polymarket.com/events/slug/china-chip-manufacturing-export-restrictions-match-act-become-law-byptptpt)
 
 ### 国会投过哪些票？
 

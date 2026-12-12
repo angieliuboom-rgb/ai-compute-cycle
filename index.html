@@ -38,7 +38,58 @@ figure{margin:22px 0;background:var(--panel);border:1px solid #c5d5c9;padding:20
 @media(max-width:540px) {
   #overview + blockquote {padding: 12px 14px;}
 }
-</style><meta content="追踪 GPU 租金、机房验收、客户回款和下一批采购，并与北电网络和历轮信用周期对照。" name="description"/><meta content="刘秋君" name="author"/><meta content="AI 算力周期的负反馈走到哪一步了？" property="og:title"/><meta content="追踪 GPU 租金、机房验收、客户回款和下一批采购，并与北电网络和历轮信用周期对照。" property="og:description"/><meta content="article" property="og:type"/><meta content="https://angieliuboom-rgb.github.io/ai-compute-cycle/" property="og:url"/><meta content="https://angieliuboom-rgb.github.io/ai-compute-cycle/stock-comparison.png" property="og:image"/><meta content="zh_CN" property="og:locale"/><style>.related-report{display:inline-block;font-size:.94rem;font-weight:600;text-underline-offset:.22em;margin-top:.2rem}</style></head><body><header><div class="hero"><div class="kicker">投资研究</div><h1>AI 算力周期的负反馈走到哪一步了？</h1><p class="byline">作者　刘秋君　｜　2026 年 11 月 24 日 20:12（新加坡时间）　｜　<a href="#update-2026-12-11">12 月 11 日更新</a></p><a class="related-report" href="coreweave/index.html">阅读 CoreWeave 预付款专项</a><br/><a class="related-report" href="match-act/">阅读 MATCH 法案研究</a><br/><a class="related-report" href="btc-stress/">阅读 BTC 跨资产压力测试</a></div></header><div class="layout"><aside><nav aria-label="报告目录"><p>沿提问路径阅读</p><a href="#update-2026-12-11">12 月 11 日更新</a><a href="#overview">核心结论</a><a href="#section-1">猜年份之前，先问谁会被迫卖、谁会停止买</a><a href="#section-2">基钦周期能否解释 AI 客户的补单节奏</a><a href="#section-3">2000 年最值得复盘的是北电改口的两个月</a><a href="#section-4">北电的股价究竟领先了多久</a><a href="#section-5">今天美国经济有多依赖 AI，与前四轮调整有何不同</a><a href="#section-6">2027 年资本开支究竟在哪个意义上见顶</a><a href="#section-7">有业绩也会有泡沫，钱最终由谁赚回来</a><a href="#section-8">哪些云厂商还能用经营现金覆盖扩产</a><a href="#section-9">英伟达一日反弹三成，远期订单仍要过验收和融资两关</a><a href="#section-10">GPU 租金和挂牌出租率已局部下跌，已租卡数却在增长</a><a href="#section-11">CoreWeave 应收占了更多现金，下一次检验是约 90 亿美元的预付款</a><a href="#section-12">同一批贷款人会为合同放款，也会为较弱的承诺多收利息</a><a href="#section-13">从买卡到首笔回款，中间谁来垫钱</a><a href="#section-14">第二批 GPU 的采购单真的少了吗</a><a href="#section-15">CoreWeave 和北电，谁先承担买错设备的损失</a><a href="#section-16">谁最像 Bridge，90 亿美元能追到哪一批设备</a><a href="#section-17">如果最坏情景发生，跌幅从哪个高点算</a><a href="#section-18">我会在什么证据出现时改判</a></nav></aside><main>
+
+#update-2026-12-12{scroll-margin-top:20px;text-wrap:pretty}
+.review1212{margin:14px 0 21px;padding:14px 18px;border-left:3px solid var(--accent);background:#edf3ec;color:var(--ink)}
+.review1212 strong{color:var(--ink)}
+.review-history{margin:30px 0 0;font-size:13px;color:var(--muted)}
+.review-history + h2{margin-top:9px}
+.tablewrap.report1212 td,.tablewrap.report1212 th{vertical-align:top;line-height:1.7}
+.report1212 .total1212 td{background:#e7f1e9;color:var(--ink);font-weight:600}
+.report1212.num1212 td:not(:first-child){white-space:nowrap}
+.report1212.txt1212 td:first-child{width:19%;font-weight:600}
+.report1212.txt1212 td:nth-child(2){width:34%}
+@media screen and (max-width:690px){
+.review1212{padding:12px 14px}
+.tablewrap.report1212 table,.tablewrap.report1212 tbody{display:block;min-width:0;width:100%}
+.tablewrap.report1212 thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.tablewrap.report1212 tr{display:block;padding:10px 0;border-block-end:1px solid var(--line)}
+.tablewrap.report1212 td,.tablewrap.report1212 td:first-child,.tablewrap.report1212 td:nth-child(2){display:block;border:0;width:100%;min-width:0;text-align:left!important;padding:4px 9px;line-height:1.65;font-size:14px;white-space:normal}
+.tablewrap.report1212 td:first-child{font-weight:650;color:var(--ink);background:#e6eee6}
+.tablewrap.report1212 td:not(:first-child):before{content:attr(data-col);display:block;color:var(--muted);font-size:12px;line-height:1.7}
+.tablewrap.report1212.num1212 td:not(:first-child){display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;column-gap:4px}
+}
+</style><meta content="追踪 GPU 租金、机房验收、客户回款和下一批采购，并与北电网络和历轮信用周期对照。" name="description"/><meta content="刘秋君" name="author"/><meta content="AI 算力周期的负反馈走到哪一步了？" property="og:title"/><meta content="追踪 GPU 租金、机房验收、客户回款和下一批采购，并与北电网络和历轮信用周期对照。" property="og:description"/><meta content="article" property="og:type"/><meta content="https://angieliuboom-rgb.github.io/ai-compute-cycle/" property="og:url"/><meta content="https://angieliuboom-rgb.github.io/ai-compute-cycle/stock-comparison.png" property="og:image"/><meta content="zh_CN" property="og:locale"/><style>.related-report{display:inline-block;font-size:.94rem;font-weight:600;text-underline-offset:.22em;margin-top:.2rem}</style></head><body><header><div class="hero"><div class="kicker">投资研究</div><h1>AI 算力周期的负反馈走到哪一步了？</h1><p class="byline">作者　刘秋君　｜　2026 年 11 月 24 日 20:12（新加坡时间）　｜　<a href="#update-2026-12-12">12 月 12 日更新</a></p><a class="related-report" href="coreweave/index.html">阅读 CoreWeave 预付款专项</a><br/><a class="related-report" href="match-act/">阅读 MATCH 法案研究</a><br/><a class="related-report" href="btc-stress/">阅读 BTC 跨资产压力测试</a></div></header><div class="layout"><aside><nav aria-label="报告目录"><p>沿提问路径阅读</p><a href="#update-2026-12-12">12 月 12 日更新</a><a href="#update-2026-12-11">12 月 11 日更新</a><a href="#overview">核心结论</a><a href="#section-1">猜年份之前，先问谁会被迫卖、谁会停止买</a><a href="#section-2">基钦周期能否解释 AI 客户的补单节奏</a><a href="#section-3">2000 年最值得复盘的是北电改口的两个月</a><a href="#section-4">北电的股价究竟领先了多久</a><a href="#section-5">今天美国经济有多依赖 AI，与前四轮调整有何不同</a><a href="#section-6">2027 年资本开支究竟在哪个意义上见顶</a><a href="#section-7">有业绩也会有泡沫，钱最终由谁赚回来</a><a href="#section-8">哪些云厂商还能用经营现金覆盖扩产</a><a href="#section-9">英伟达一日反弹三成，远期订单仍要过验收和融资两关</a><a href="#section-10">GPU 租金和挂牌出租率已局部下跌，已租卡数却在增长</a><a href="#section-11">CoreWeave 应收占了更多现金，下一次检验是约 90 亿美元的预付款</a><a href="#section-12">同一批贷款人会为合同放款，也会为较弱的承诺多收利息</a><a href="#section-13">从买卡到首笔回款，中间谁来垫钱</a><a href="#section-14">第二批 GPU 的采购单真的少了吗</a><a href="#section-15">CoreWeave 和北电，谁先承担买错设备的损失</a><a href="#section-16">谁最像 Bridge，90 亿美元能追到哪一批设备</a><a href="#section-17">如果最坏情景发生，跌幅从哪个高点算</a><a href="#section-18">我会在什么证据出现时改判</a></nav></aside><main>
+<h2 id="update-2026-12-12">12 月 12 日更新｜工地放慢了，客户还愿意续租吗？</h2>
+<p class="review1212"><strong>维持上期判断。融资压力已拖慢个别项目，现有证据还不足以认定终端需求普遍下滑或上游全年净订单收缩。</strong> 新披露的两份合同解释了原因。一份把未来机房租了出去，但最终客户要付多少钱还不清楚。另一份锁定了在用设备的续约价格，出租方还要承担升级费用。</p>
+<h3>两份合同分别证明了什么</h3>
+<div aria-label="新证据 能确认的变化" class="tablewrap report1212 txt1212" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">新证据</th>
+<th scope="col">能确认的变化</th>
+<th scope="col">还缺什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-col="新证据">得州 Dorothy 3 一期</td>
+<td data-col="能确认的变化">12 月 11 日公告显示，意向书已换成正式租约。关键 IT 负荷 52.8 兆瓦，十年基础租金约 10.53 亿美元。</td>
+<td data-col="还缺什么">合资公司与 ChronoScale 分别通过子公司出租、承租。Applied Digital 持有合资公司 51% 权益，也控股 ChronoScale。公告提到拟服务美国大型云厂商，未披露该厂商承担的保底付款。二期另 50 兆瓦供电申请仍在评估。<a href="https://www.sec.gov/Archives/edgar/data/64463/000149315226056297/ex99-1.htm">合资交割及租约公告</a></td>
+</tr>
+<tr>
+<td data-col="新证据">另一笔 H100 算力续约</td>
+<td data-col="能确认的变化">12 月 7 日公司披露，续约价格较原合同提高 72%。第七份补充协议约定为 Together AI 提供 3,072 张 H100 的算力，2027 年 3 月 1 日起计 18 个月。</td>
+<td data-col="还缺什么">绝对单价隐去，原附约下的设备不自动转入。运营方自费升级网络，超过约定期限 30 天仍未完成，客户可书面终止受影响地点的服务或要求降价。<a href="https://www.sec.gov/Archives/edgar/data/1549084/000149315226055766/ex99-1.htm">公司公告</a> · <a href="https://www.sec.gov/Archives/edgar/data/1549084/000149315226055766/ex10-1.htm">补充协议</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>上期跟踪的 <a href="https://data.ornn.com/gpu-cloud-price-comparison">Ornn 成交价格</a>中，H100 SXM 截至 12 月 9 日的近 30 日跌幅为 12.1%。<strong>单笔续约涨价与市场样本走低可以同时发生。</strong> 两者的比较基期、合同期限和服务条件不同。判断旧卡还能赚多少钱，要看实际续租数量、空置期和升级开支。同一批容量的机房租金与算力服务费也不能相加当成两份终端需求。</p>
+<h3>一座园区延后，上游到底少卖多少？</h3>
+<p>Monarch 园区因融资未齐<a href="https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/">缩减施工</a>。按<a href="https://www.sec.gov/Archives/edgar/data/2110365/000119312526395475/ck0002110365-ex10_25.htm">服务订单第 5、9 条</a>，要逐批核客户验收和起付。设备按期到货、机房却没交付，运营商可能先垫现金。设备若能转供别的客户，供应商当年损失就会小一些。</p>
+<p>拿<a href="https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm">园区约 210 亿至 220 亿美元的计算设备资本开支计划</a>做压力测试。假设总预算中有 10% 原应在同一年交付却推迟到次年。若同年可等额转供一半，供应商净递延约 <strong>10.5 亿至 11 亿美元</strong>。若能转供八成，净递延降到 <strong>4.2 亿至 4.4 亿美元</strong>。真实批次和转供比例尚未披露，递延金额以后仍可能补回。</p>
+<p><strong>下一次检验在新加坡时间 12 月 15 日 06:00 的<a href="https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx">甲骨文业绩会</a>。</strong> 先看新增机房验收、客户预付与应收回款是否同步。只有新工地放慢、在用设备续租稳定，仍偏向项目融资受阻。若已有资金和电力的机房也出现出租率、续租价及回款同步下降，再扩大对需求的担忧。若多个买家减量且设备转供受阻，再下调上游净交付判断。</p>
+<p class="review-history">往期记录　·　以下保留各次判断和当时数据。<a href="#update-2026-12-12">回到 12 月 12 日更新 ↑</a></p>
 <h2 id="update-2026-12-11">12 月 11 日更新｜融资已拖慢个别工地，硬件需求仍分化</h2>
 <p><strong>这轮负反馈已经从融资条件传到了项目工期。</strong> Nscale 因融资未全到位，开始缩减为 Anthropic 供算力的 Monarch 园区施工。与此同时，CoreWeave 已完成一轮母公司融资，博通的 AI 半导体销售仍在增长。现在要分清哪座园区晚交、哪笔钱已到、哪批设备真的少买了。金额单位为美元，企业公告日期按当地日期。<a href="https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/">Nscale 声明</a> · <a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm">CoreWeave 交割文件</a> · <a href="https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm">博通财报</a></p>
 <div aria-label="最新研究数据" class="tablewrap" role="region" tabindex="0"><table>
