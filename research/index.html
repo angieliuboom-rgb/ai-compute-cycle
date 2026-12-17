@@ -3,7 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#f6f8fc">
 <meta name="description" content="刘秋君与 AI 研究员共同研究产业与企业。查阅匿名研究案例、财报前后样本和风险提醒的历史核验。">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none';base-uri 'none';form-action 'none';object-src 'none';script-src 'sha256-fCXj7kb72NuRHUqCfFTSts+S0ku4otU+M6GdLHaaZbY=' 'sha256-wQp0/o91xQ/EOOld9glFkwyveu1Cp2buaqE3gVmS9rU=' 'sha256-0xuPvGOGJCa45XMRV4r3Imk/v40V/nwuzIt862ubHz8=' 'sha256-n1rDjeHi94dIIkM4tmrrkydZcuS+ZaTugharekt+bcc=' 'sha256-1owhRYwng6MZiVPvPfr7SK+xRlQU91nmJewGGPnxXBI=' 'sha256-/1EdGYeZskEgHtKKqHYfPI4MS6OFAnwkwjaGhV/8l+A=';style-src 'sha256-wkSVVk9GF73bbpODbKDzhi8oCAArjU5DXvvi6XiQwlc=' 'sha256-Ak4Zzljr1FVFhZkmFv/M1+ZqnSv7cMDKn+Ncu6HBXDs=';img-src 'self' data:;connect-src 'self' https://qiujun-research.chalkytrail12.chatgpt.site/reading-github;font-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';base-uri 'none';form-action 'none';object-src 'none';script-src 'sha256-fCXj7kb72NuRHUqCfFTSts+S0ku4otU+M6GdLHaaZbY=' 'sha256-wQp0/o91xQ/EOOld9glFkwyveu1Cp2buaqE3gVmS9rU=' 'sha256-0xuPvGOGJCa45XMRV4r3Imk/v40V/nwuzIt862ubHz8=' 'sha256-n1rDjeHi94dIIkM4tmrrkydZcuS+ZaTugharekt+bcc=' 'sha256-1owhRYwng6MZiVPvPfr7SK+xRlQU91nmJewGGPnxXBI=' 'sha256-UvJ+TlRvyBOztGNiyy5LGSqpWMLPeQsb+JHa+iw85p4=';style-src 'sha256-wkSVVk9GF73bbpODbKDzhi8oCAArjU5DXvvi6XiQwlc=' 'sha256-Ak4Zzljr1FVFhZkmFv/M1+ZqnSv7cMDKn+Ncu6HBXDs=';img-src 'self' data:;connect-src 'self' https://qiujun-research.chalkytrail12.chatgpt.site/reading-github;font-src 'self'">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NiA1NiI+PHBhdGggZmlsbD0iIzY4NTZlZSIgZD0iTTggMTggOSA3cTEtNCA1LTJsMTAgNnE1LTEgOSAwbDktNnE0LTIgNSAybDEgMTFxNCA1IDQgMTNjMCAxMy0xMSAyMC0yNCAyMFM0IDQ0IDQgMzFxMC04IDQtMTNaIi8+PHJlY3QgeD0iMTAiIHk9IjE5IiByeD0iMTEiIHdpZHRoPSIzNiIgaGVpZ2h0PSIyMiIgZmlsbD0iIzIwMWI1MCIvPjxwYXRoIGQ9Ik0yMSAyN3Y2bTE0LTZ2NiIgc3Ryb2tlPSIjYWFmZmVmIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik00NiAxMHE1IDEgNiA2IDEtNSA1LTYtNC0xLTUtNi0xIDUtNiA2IiBmaWxsPSIjZmY5MzQzIi8+PC9zdmc+" type="image/svg+xml">
 <style>/* 秋君研究室 / 演示界面 */
 :root{
@@ -4465,7 +4465,7 @@ const $=id=>document.getElementById(id),rnd=()=>Array.from(crypto.getRandomValue
 const target='https://qiujun-research.chalkytrail12.chatgpt.site/reading-github';
 let key='',lastKey=0,opening=null;
 async function request(params={}){
- const ac=new AbortController(),timer=setTimeout(()=>ac.abort(),5500);
+ const ac=new AbortController(),timer=setTimeout(()=>ac.abort(),15000);
  try{
    const response=await fetch(target,{mode:'cors',credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer',signal:ac.signal,...params});
    if(!response.ok)throw Error();
@@ -4478,15 +4478,22 @@ async function grant(){
  key=v.key;lastKey=Date.now()
 }
 async function post(path,body,keepalive=false,valid=()=>true){
- if(path!=='/reading'||!valid()||body.allow!==true&&body.erase!==true)throw Error();
+ const permitted=()=>valid()&&(body.erase===true||JSON.parse(localStorage.getItem('qiujun-research-pages-reading-v1')||'{}')?.id===body.browser);
+ if(path!=='/reading'||!permitted()||body.allow!==true&&body.erase!==true)throw Error();
  if(!key||Date.now()-lastKey>3200000){
    if(!opening)opening=grant().finally(()=>{opening=null});
    await opening;
  }
- if(!valid())throw Error();
- try{
-   return await request({method:'POST',headers:{'Content-Type':'application/json','X-Room':key},body:JSON.stringify(body),keepalive});
- }catch{key='';throw Error()}
+ if(!permitted())throw Error();
+ // On a slow route an acknowledged write can lose its response. Reuse the same sequence.
+ const send=()=>request({method:'POST',headers:{'Content-Type':'application/json','X-Room':key},body:JSON.stringify(body),keepalive});
+ try{return await send()}
+ catch{
+   if(!keepalive&&navigator.onLine&&permitted()&&document.visibilityState==='visible'){
+     try{return await send()}catch{}
+   }
+   key='';throw Error()
+ }
 }
 function research(test,github=false){
  const name=github?'qiujun-research-pages-reading-v1':'autumn-reading-v1',status=$('choice-status'),yes=$('room-yes'),no=$('room-no'),button=$('room-options');
@@ -4542,7 +4549,7 @@ function research(test,github=false){
  function tick(){
   if(!opted||!visit)return;
   const t=Date.now(),diff=t-last;last=t;
-  if(t>=wall+86400000||!visible()||t-wake>120000||diff<0||diff>8000)return;
+  if((!acked&&t-wall>100000)||t>=wall+86400000||!visible()||t-wake>120000||diff<0||diff>8000)return;
   const area=screen();if(!area)return;
   visit.times[area]=(visit.times[area]||0)+diff;
   visit.seconds[area]=Math.floor(visit.times[area]/1000);
@@ -4624,5 +4631,6 @@ function research(test,github=false){
  setInterval(()=>{if(visible()&&Date.now()-wake<=135000)sync()},30000);
 }
 research(false,true);
+window.addEventListener('online',()=>{const btn=$('reading-retry');if(btn&&!btn.hidden&&document.visibilityState==='visible')btn.click()});
 })();
 </script></body></html>
