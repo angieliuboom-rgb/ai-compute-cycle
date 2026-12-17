@@ -3,7 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#f6f8fc">
 <meta name="description" content="刘秋君与 AI 研究员共同研究产业与企业。查阅匿名研究案例、财报前后样本和风险提醒的历史核验。">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none';base-uri 'none';form-action 'none';object-src 'none';script-src 'sha256-fCXj7kb72NuRHUqCfFTSts+S0ku4otU+M6GdLHaaZbY=' 'sha256-wQp0/o91xQ/EOOld9glFkwyveu1Cp2buaqE3gVmS9rU=' 'sha256-ZQ7NJcMzMqUh2kFQJ82MFNxDZ0+QpsnQPT8s1Q8YM5s=' 'sha256-n1rDjeHi94dIIkM4tmrrkydZcuS+ZaTugharekt+bcc=' 'sha256-1owhRYwng6MZiVPvPfr7SK+xRlQU91nmJewGGPnxXBI=';style-src 'sha256-wkSVVk9GF73bbpODbKDzhi8oCAArjU5DXvvi6XiQwlc=' 'sha256-6/pqAnKRAvW0rtG9E6uxyJmKYWGmGhsvt8TNop0KNyw=';img-src 'self' data:;connect-src 'self';font-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';base-uri 'none';form-action 'none';object-src 'none';script-src 'sha256-fCXj7kb72NuRHUqCfFTSts+S0ku4otU+M6GdLHaaZbY=' 'sha256-wQp0/o91xQ/EOOld9glFkwyveu1Cp2buaqE3gVmS9rU=' 'sha256-0xuPvGOGJCa45XMRV4r3Imk/v40V/nwuzIt862ubHz8=' 'sha256-n1rDjeHi94dIIkM4tmrrkydZcuS+ZaTugharekt+bcc=' 'sha256-1owhRYwng6MZiVPvPfr7SK+xRlQU91nmJewGGPnxXBI=';style-src 'sha256-wkSVVk9GF73bbpODbKDzhi8oCAArjU5DXvvi6XiQwlc=' 'sha256-Ak4Zzljr1FVFhZkmFv/M1+ZqnSv7cMDKn+Ncu6HBXDs=';img-src 'self' data:;connect-src 'self';font-src 'self'">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NiA1NiI+PHBhdGggZmlsbD0iIzY4NTZlZSIgZD0iTTggMTggOSA3cTEtNCA1LTJsMTAgNnE1LTEgOSAwbDktNnE0LTIgNSAybDEgMTFxNCA1IDQgMTNjMCAxMy0xMSAyMC0yNCAyMFM0IDQ0IDQgMzFxMC04IDQtMTNaIi8+PHJlY3QgeD0iMTAiIHk9IjE5IiByeD0iMTEiIHdpZHRoPSIzNiIgaGVpZ2h0PSIyMiIgZmlsbD0iIzIwMWI1MCIvPjxwYXRoIGQ9Ik0yMSAyN3Y2bTE0LTZ2NiIgc3Ryb2tlPSIjYWFmZmVmIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik00NiAxMHE1IDEgNiA2IDEtNSA1LTYtNC0xLTUtNi0xIDUtNiA2IiBmaWxsPSIjZmY5MzQzIi8+PC9zdmc+" type="image/svg+xml">
 <style>/* 秋君研究室 / 演示界面 */
 :root{
@@ -1130,9 +1130,6 @@ label.c-legend i{border-top:2px dashed var(--brand)}label.c-legend b{color:var(-
 .file-main{min-width:0;display:flex;flex-direction:column}
 .file-legend{flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--quiet);min-height:21px}
 .file-legend span{gap:5px}
-.file-legend i{display:inline-block;flex:none;width:9px;height:9px;border-radius:50%;background:var(--tint)}
-.file-legend .square{border-radius:2px}.file-legend .diamond{transform:rotate(45deg);border-radius:1px}.file-legend .dash{width:18px;height:2.6px;border-radius:1px}
-.file-legend .hollow{background:white;border:1.5px solid var(--tint)}
 .file-canvas{width:100%;height:clamp(252px,18.7vw,316px);position:relative;margin-top:6px;touch-action:pan-y pinch-zoom;flex:auto}
 #file-plot{width:100%;height:100%;display:block;overflow:visible;position:absolute;inset:0;stroke:none;fill:none;stroke-width:1;touch-action:pan-y pinch-zoom}
 #file-plot text{font:12px var(--sans);font-variant-numeric:tabular-nums;pointer-events:none}
@@ -1214,7 +1211,6 @@ label.c-legend i{border-top:2px dashed var(--brand)}label.c-legend b{color:var(-
  #file-switches button{font-size:12px;padding:6px 8px}
  .file-insight{font-size:13px;padding:11px;gap:7px}
  .file-legend{gap:5px 10px}.file-legend i{width:8px;height:8px}
- .file-legend i.dash{width:12px}
  #file-plot text{font-size:11px}#file-plot .f-bold{font-size:12px}
  .file-canvas{height:232px}.file-bar .section-tag{gap:6px}
  #company-file .file-bar h3{font-size:15px}
@@ -1319,6 +1315,101 @@ label.c-legend i{border-top:2px dashed var(--brand)}label.c-legend b{color:var(-
  #file-numbers>small{font-size:11px}
 }
 
+/* 个股工作台的案例名、观察维度和数据标记分别表达。 */
+#company-file .file-bar .section-tag {gap:11px;display:flex;align-items:center;flex-wrap:wrap}
+#company-file .file-bar #file-title{font-size:clamp(18px,1.5vw,21px);font-weight:710;line-height:1.4}
+#company-file .file-bar #file-scope{
+ display:inline-flex;align-items:center;white-space:nowrap;font-size:15px;font-weight:680;
+ line-height:1.45;letter-spacing:.015em;padding:4px 11px;margin:0;background:var(--tint);
+ color:var(--brand-ink);border:1px solid #c3cffb;border-radius:7px
+}
+#company-file .file-bar .section-tag>svg{color:var(--brand);height:21px;width:21px}
+#company-file .file-space{border-color:#c8d2e1}
+#company-file #file-kicker{font-weight:680;color:var(--brand-ink);font-size:13px;margin-bottom:4px}
+#company-file .file-steps small{font-weight:600;letter-spacing:.04em;color:#566780}
+#company-file .file-steps button[aria-pressed="true"]{font-weight:670}
+#company-file .file-mini .file-indicators i{border:1px solid #b7c4d3;background:repeating-linear-gradient(135deg,#f7f9fc 0 3px,#d1dbe8 3px 5px)}
+#company-file .file-mini .file-indicators i:nth-child(-n+5){background:#7990ab;border-color:transparent}
+#company-file .file-mini .file-indicators i:nth-child(-n+2){background:var(--brand)}
+#company-file .file-insight{background:#eef2fc;color:var(--body);border-left:3px solid #8da2df}
+#company-file .file-insight svg{color:var(--brand)}
+#company-file #file-legend{gap:5px 13px;line-height:1.55;color:var(--body);font-size:13px}
+#company-file #file-legend span{gap:3px;white-space:nowrap}
+#company-file #file-legend svg{stroke:none;fill:none;flex:none;display:block}
+#company-file #file-legend[role=group]{display:flex;gap:5px;flex-wrap:wrap;padding-bottom:4px}
+#company-file #file-legend button{
+ display:inline-flex;align-items:center;justify-content:center;gap:4px;border-radius:6px;
+ font-size:13px;font-weight:550;white-space:nowrap;padding:6px 9px;border:1px solid var(--edge);color:var(--body);background:white
+}
+#company-file #file-legend button:hover{border-color:#9dadde;background:#f5f7fe}
+#company-file #file-legend button[aria-pressed=true]{color:var(--brand-ink);background:#e9efff;border-color:var(--brand);box-shadow:inset 0 0 0 .4px var(--brand);font-weight:670}
+#company-file #file-legend button:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+#company-file #file-skip button:not([aria-pressed=true]){color:var(--body);border-color:#cbd4e1;background:#fbfcfe}
+#company-file #file-skip button:not([aria-pressed=true]):hover{background:var(--tint);border-color:#a3b5e0}
+#file-plot .ip-value{paint-order:stroke;stroke:white;stroke-width:4px;stroke-linejoin:round}
+#company-file #file-reading{color:var(--body)}
+#company-file #file-switches button[aria-pressed=true],#company-file .file-aux button[aria-pressed=true]{box-shadow:0 0 0 1px #b6c5f2,0 1px 3px #122b5d0f;color:var(--brand-ink);font-weight:680}
+@container(max-width:1050px){
+ #company-file #file-legend {gap:4px 9px;font-size:12px}
+ #company-file #file-legend button{font-size:12px;padding:6px}
+}
+@container(max-width:720px){
+ #company-file .file-bar .section-tag{gap:7px}
+ #company-file .file-bar #file-title{font-size:17px}
+ #company-file .file-bar #file-scope{font-size:13px;padding:3px 7px}
+ #company-file #file-legend[role=group]{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+ #company-file #file-legend button{padding:6px 0;min-height:33px}
+ #company-file #file-kicker{font-size:12px}
+}
+@container(max-width:445px){
+ #company-file .file-bar .section-tag>svg{display:none}
+ #company-file .file-bar #file-title{font-size:16px}
+ #company-file .file-bar #file-scope{font-size:12.5px;padding:3px 6px}
+ #company-file .file-bar{gap:5px}
+ #company-file #file-legend {gap:5px 8px}
+ #company-file #file-legend button svg{width:22px}
+ #company-file #file-legend span{gap:2px}
+}
+@container(max-width:322px){
+ #company-file .file-bar #file-title{font-size:15px}
+ #company-file .file-bar #file-scope{font-size:12px;padding:3px 4px}
+ #company-file .file-bar .section-tag{gap:4px}
+ #company-file #file-play{padding:6px 7px}
+ #company-file #file-legend button svg{width:18px}
+ #company-file #file-legend button{gap:2px}
+}
+
+@container(max-width:900px){
+ #company-file[data-view="0"] .file-canvas{min-height:315px}
+}
+@container(max-width:440px){
+ #company-file #file-plot [data-ip-label]{font-size:11.5px}
+ #company-file .file-board{row-gap:12px}
+}
+@container(max-width:295px){
+ #company-file .file-bar #file-title{font-size:14px}
+ #company-file .file-bar #file-scope{font-size:11.5px}
+ #company-file .file-bar #file-play{letter-spacing:-.02em;padding:6px}
+ #company-file #file-plot .ip-value{font-size:11px}
+ #company-file #file-plot [data-ip-label]{font-size:11px}
+}
+#file-numbers .ip-bridge{margin-top:8px;display:grid;row-gap:4px;font-size:13px;line-height:1.55}
+#file-numbers .ip-bridge>div{display:flex;justify-content:space-between;gap:7px;align-items:baseline;color:var(--body)}
+#file-numbers .ip-bridge b{font-size:15px;font-weight:650}
+@container(max-width:710px){
+ #company-file[data-view="2"] .file-brief{grid-template-columns:minmax(172px,1fr) minmax(0,1fr)}
+ #company-file[data-view="2"] #file-numbers strong{font-size:23px}
+}
+@container(max-width:535px){
+ #company-file[data-view="2"] #file-numbers{grid-column:1/-1}
+ #company-file[data-view="2"] .file-brief{grid-template-columns:1fr}
+ #company-file[data-view="2"] #file-numbers .ip-bridge{border-block:1px solid var(--edge);padding:8px 0;margin-top:4px}
+}
+@container(max-width:535px){
+ #company-file:not([data-view="0"]) #file-numbers{grid-column:1/-1}
+ #company-file:not([data-view="0"]) .file-brief{grid-template-columns:1fr}
+ #company-file[data-view="0"] .file-canvas{min-height:336px}
+}
 /* 收盘摘要与可复核区间 */
 #daily-open,.daily-option,.daily-step button{font-variant-numeric:tabular-nums;cursor:pointer}
 #daily-open{display:inline-flex;gap:10px;align-items:center;border-radius:10px;background:var(--pale);border:1px solid #aab7ca;color:var(--brand);padding:8px 13px;font-size:14px;line-height:1.35;white-space:nowrap;letter-spacing:0}
@@ -3498,10 +3589,19 @@ const {line,high,pins}=data,cut=data.window;
 const rel=n=>Math.abs(n)<.05?'持平':(n>0?'高 ':'低 ')+Math.abs(n).toFixed(1)+'%';
 const chinaDate=s=>s.slice(0,4)+' 年 '+Number(s.slice(5))+' 月';
 const changeLabel=q=>dd?'距前高 '+pct(q[3]):'较上市首日 '+pct(q[2]);
-const green='#354fbb',amber='#59677d',gold='#819dec',violet='#313a5e',sky='#6584be',tint='#9ba8c5',slate='#697795',muted='#556581',hair='#dbe2ef',pale='#e5ebfe';
-const src=[green,amber,violet,sky,gold],labs=['新系列','老系列甲','老系列乙','系列丙','系列丁'];
+const brand='#334fba',ink='#34435d',gold='#657595',violet='#252d43',sky='#5e7597',tint='#93a2b9',slate='#52617d',muted='#47556b',hair='#d7deeb',pale='#e5ebfe';
+const up='#b52e43',down='#087360';
+const labs=['新系列','老系列甲','老系列乙','系列丙','系列丁'];
+const series=[
+ {c:'#304cbe',type:'circle',dash:''},
+ {c:'#222e42',type:'square',dash:'10 5'},
+ {c:'#52627d',type:'diamond',dash:'3 4'},
+ {c:'#5276b5',type:'hollow',dash:'10 3 2 3'},
+ {c:'#646779',type:'up',dash:'1 4'}
+];
+let focusIP=-1;
 const captions=[
- ['01　市场与经营','从需求回暖到增长放缓，股价走到哪了？','股价先跌，经营信号随后转弱。六月我担心的是增速放缓，当时没有预判到十月披露的降幅。'],
+ ['01　股价与信号','从需求回暖到增长放缓，股价走到哪了？','股价先跌，经营信号随后转弱。六月我担心的是增速放缓，当时没有预判到十月披露的降幅。'],
  ['02　经营周期','收入创新高，增长还在加速吗？','六月担心公司增长放缓。八月披露的收入仍是样本内同期最高，但增长速度已经显著下降。'],
  ['03　产品接力','新品能接住老品的下滑吗？','只看老品，会低估新品的贡献。只看新品，又会高估全公司的增长速度。'],
  ['04　区域与渠道','同一家公司，增长来自哪里？','线下增长并不保证整个市场增长。两个海外区域的线上收缩，抵消了当地线下业务的改善。'],
@@ -3527,7 +3627,7 @@ const episodes=[
  ['短暂缓和','局部数据出现缓和。公司整体的恢复仍待后续披露核验。'],
  ['监测规则登记月','十二月才登记监测规则。此前记录均为历史重建，不能作为当时已发出提醒的凭证。']
 ];
-const spec={risk:[amber,'circle','经营转弱'],resume:[tint,'hollow','资料续接'],ease:[green,'circle','缓和'],update:[tint,'hollow','补充观察'],note:[violet,'diamond','经理原稿'],half:[sky,'square','公司披露'],quarter:[sky,'square','公司披露']};
+const spec={risk:[down,'down','经营转弱'],resume:[slate,'hollow','资料续接'],ease:[up,'up','缓和'],update:[slate,'hollow','补充观察'],note:[violet,'diamond','经理原稿'],half:[sky,'square','公司披露'],quarter:[sky,'square','公司披露']};
 const kpi=el('file-numbers'),legend=el('file-legend');
 let index=0,chosen=0,dd=false,elapsed=0,clock=0,raf=0,on=false,finished=false,W=0,H=0,spots=[],move=null;
 const years=[2021,2022,2023,2024,2025,2026],num=a=>String(a).padStart(2,'0'),pct=n=>(n>0?'+':'')+String(n).replace('-','−')+'%',safe=(x,a,b)=>Math.max(a,Math.min(x,b));
@@ -3544,13 +3644,32 @@ function txt(x,y,v,anchor='start',color=muted,b=false){
 const rule=(x,y,u,v,s=hair,dash='',width=1)=>shape('line',{x1:x,y1:y,x2:u,y2:v,stroke:s,'stroke-width':width,'stroke-dasharray':dash});
 function rect(x,y,w,h,c,r=2,op=1){return shape('rect',{x,y,width:Math.max(0,w),height:Math.max(0,h),fill:c,rx:r,opacity:op})}
 function path(p,c,w=2){return shape('path',{d:p.map(([x,y],i)=>(i?'L':'M')+x.toFixed(2)+' '+y.toFixed(2)).join(' '),stroke:c,'stroke-width':w,'stroke-linejoin':'round','stroke-linecap':'round',fill:'none',pathLength:1,class:'f-trace'})}
-function mark(x,y,c,how='circle',r=4){
+function mark(x,y,c,how='circle',r=4,parent=svg){
  const a={fill:how==='hollow'?'#fff':c,stroke:how==='hollow'?c:'#fff','stroke-width':1.6};
- if(how==='diamond')return shape('rect',{...a,x:x-r,y:y-r,width:r*2,height:r*2,rx:1,transform:'rotate(45 '+x+' '+y+')'});
- if(how==='square')return shape('rect',{...a,x:x-r,y:y-r,width:r*2,height:r*2,rx:1.4});
- return shape('circle',{...a,cx:x,cy:y,r})
+ if(how==='diamond')return shape('rect',{...a,x:x-r,y:y-r,width:r*2,height:r*2,rx:1,transform:'rotate(45 '+x+' '+y+')'},parent);
+ if(how==='square')return shape('rect',{...a,x:x-r,y:y-r,width:r*2,height:r*2,rx:1.4},parent);
+ if(how==='up'||how==='down'){
+   const u=(how==='up'?1:-1)*r;
+   return shape('path',{...a,d:'M'+x+' '+(y-1.38*u)+' l'+(1.32*r)+' '+(2.25*u)+' h'+(-2.64*r)+' Z','stroke-width':1.05,'stroke-linejoin':'round'},parent)
+ }
+ if(how==='plus'||how==='minus'){
+   const g=shape('g',{},parent);
+   shape('circle',{...a,cx:x,cy:y,r:r*1.21,'stroke-width':1},g);
+   const t=r*.6;
+   shape('path',{d:'M'+(x-t)+' '+y+' h'+(2*t)+(how==='plus'?' M'+x+' '+(y-t)+' v'+(2*t):''),stroke:'#fff','stroke-linecap':'round','stroke-width':Math.max(1.2,r*.29)},g);return g
+ }
+ return shape('circle',{...a,cx:x,cy:y,r},parent)
 }
-function keys(a){legend.replaceChildren();a.forEach(([s,c,m])=>{const box=add('span','',legend),i=add('i','',box);i.style.setProperty('--tint',c);i.className=m||'';box.append(document.createTextNode(s))})}
+function glyph(box,c,m,dash=null){
+ const w=dash!==null?28:m==='dash'?20:16;
+ const ico=shape('svg',{'aria-hidden':true,width:w,height:16,viewBox:'0 0 '+w+' 16'},box);
+ if(dash!==null||m==='dash'||m==='empty')shape('line',{x1:2,x2:w-2,y1:8,y2:8,stroke:c,'stroke-linecap':'round','stroke-width':2.3,'stroke-dasharray':dash||'none'},ico);
+ if(m!=='dash'&&m!=='empty')mark(w/2,8,c,m,m==='diamond'?4.7:5.4,ico)
+}
+function keys(a){
+ legend.replaceChildren();legend.removeAttribute('role');legend.removeAttribute('aria-label');
+ a.forEach(([s,c,m])=>{const box=add('span','',legend);glyph(box,c,m);box.append(document.createTextNode(s))})
+}
 function note(title,value,head,copy,warn=false,sub=''){
  kpi.replaceChildren();add('small',title,kpi);add('strong',value,kpi).className=warn?'warn':'';if(sub)add('small',sub,kpi);write('caption',head);write('reading',copy)
 }
@@ -3576,8 +3695,8 @@ const steps={
 };
 const phase=[...data.steps.map(([j,id])=>{
  const [title,...body]=steps[id],trade=['enter','trim','trim2'].includes(id),human=id==='study',tape=id==='rise';
- const col=trade?(id==='enter'?green:amber):human?violet:tape?gold:sky;
- return {j,id,title,body,lane:trade?2:human||tape?1:0,col,how:trade?'circle':human||tape?'diamond':'square',source:trade?'事后模拟':human?'稿件署期':tape?'行情复核':'公司披露'};
+ const col=trade?(id==='enter'?up:down):human||tape?violet:sky;
+ return {j,id,title,body,lane:trade?2:human||tape?1:0,col,how:trade?(id==='enter'?'plus':'minus'):human||tape?'diamond':'square',source:trade?'事后模拟':human?'稿件署期':tape?'行情复核':'公司披露'};
 }),...pins.map(([j,k],i)=>{
  const [col,how,copy]=spec[k],human=k==='note',disclose=k==='half'||k==='quarter';
  const title=({0:'首次转弱',6:'看淡增长',9:'增速放缓',12:'收入转负',14:'规则登记'})[i]||copy;
@@ -3624,11 +3743,11 @@ function guide(points,a,b,x,py,base,summary){
  const seq=points.slice(a,b+1).map((_,i)=>[x(i+a),py(i+a)]);
  if(base!==null){
    const defs=shape('defs'),gr=shape('linearGradient',{id:'filewash',x1:'0',y1:'0',x2:'0',y2:'1'},defs);
-   shape('stop',{offset:'0','stop-color':green,'stop-opacity':.19},gr);
-   shape('stop',{offset:'1','stop-color':green,'stop-opacity':.018},gr);
+   shape('stop',{offset:'0','stop-color':brand,'stop-opacity':.19},gr);
+   shape('stop',{offset:'1','stop-color':brand,'stop-opacity':.018},gr);
    shape('path',{d:'M'+x(a)+' '+base+' '+seq.map(v=>'L'+v.join(' ')).join(' ')+' L'+x(b)+' '+base+' Z',fill:'url(#filewash)'});
  }
- path(seq,green,2.1);dateTicks(points,a,b,x);
+ path(seq,brand,2.1);dateTicks(points,a,b,x);
  const mouse=rule(-1,18,-1,H-25,'#53667f','3 3');mouse.style.visibility='hidden';
  move=mx=>{
    let i=a;for(let k=a+1;k<=b;k++)if(Math.abs(x(k)-mx)<Math.abs(x(i)-mx))i=k;
@@ -3641,13 +3760,33 @@ const loBuy=()=>line.findIndex(v=>v[1]>='2023.01');
 const hiBuy=()=>line.findIndex(v=>v[1]>='2024.10');
 function price(){
  const a=zoom===1?loBuy():zoom===2?cut:0,b=zoom===1?hiBuy():line.length-1;
- const xl=W<440?43:51,xr=W-10,top=28,base=H-91,w=xr-xl,u=dd?3:2;
+ const xl=W<440?43:51,xr=W-10,top=28,w=xr-xl,u=dd?3:2;
  const x=i=>xl+w*(line[i][0]-line[a][0])/(line[b][0]-line[a][0]);
+ // 相邻标记只错开纵向行位。横坐标始终是原交易日。
+ const bands=['披露','经营','研究','模拟'].map(label=>({label,ends:[],cells:[]}));
+ const visible=phase.filter(e=>e.j>=a&&e.j<=b),coords=new Map();
+ for(const e of visible){
+   const group=e.source==='公司披露'?0:e.lane+1,band=bands[group],left=x(e.j);
+   const r=group===3?(W<470?5:6):zoom?(W<470?4:5.1):W<470?3.05:W<620?3.8:4.4;
+   const half=r*(e.how==='diamond'?1.42:e.how==='square'||e.how==='hollow'?1:1.32)+.45;
+   let k=band.ends.findIndex(end=>end<=left-half);
+   if(k===-1)k=band.ends.length;
+   band.ends[k]=left+half;
+   const pos={e,k,r};band.cells.push(pos);coords.set(e,pos)
+ }
+ let edge=H-23;
+ for(const row of [...bands].reverse()){
+   const n=Math.max(1,row.ends.length),step=Math.ceil(1+2*Math.max(0,...row.cells.map(({r,e})=>r*(e.how==='diamond'?1.42:e.how==='square'?1:e.how==='plus'||e.how==='minus'?1.21:1.15))));
+   row.h=18+(n-1)*step;row.y=edge-row.h/2;
+   for(const cell of row.cells)cell.y=row.y+step*(cell.k-(n-1)/2);
+   edge-=row.h+3
+ }
+ const base=edge-5;
  const values=line.slice(a,b+1).map(r=>r[u]);
  const unit=dd?20:zoom===1?25:100,lo=Math.min(0,Math.floor(Math.min(...values)/unit)*unit),hi=dd?0:Math.max(0,Math.ceil(Math.max(...values)/unit)*unit);
  const grid=Array.from({length:Math.round((hi-lo)/unit)+1},(_,j)=>lo+unit*j);
  const y=n=>base-(base-top)*(n-lo)/(hi-lo),py=i=>y(line[i][u]);
- keys([[dd?'距历史最高收盘价':'较上市首日涨跌',green,'dash'],['经营披露',sky,'square'],['经营转弱',amber],['研究判断',violet,'diamond'],['模拟操作',green]]);
+ keys([[dd?'距历史最高收盘价':'较上市首日涨跌',brand,'dash'],['公司披露',sky,'square'],['经营转弱',down,'down'],['缓和',up,'up'],['续接或补充',slate,'hollow'],['研究判断',violet,'diamond'],['模拟买入',up,'plus'],['模拟减仓',down,'minus']]);
  for(const f of grid){
    const z=y(f);rule(xl,z,xr,z,f===0?'#9daec6':hair,f===0?'':'3 3');
    txt(xl-5,z+4,pct(f),'end')
@@ -3659,21 +3798,24 @@ function price(){
    if(Math.abs(x(high)-px)>(W<445?78:96))txt(x(high),15,'阶段高点','middle','#394e86',true);
  }
  guide(line,a,b,x,py,dd?null:y(0),i=>changeLabel(line[i]));
- const lane=l=>base+14+21*l;
- ['经营','研究','模拟'].forEach((s,i)=>{rule(xl,lane(i),xr,lane(i),'#dde3ef');txt(xl-6,lane(i)+4,s,'end',muted,true)});
- rule(px,top,px,lane(2)+5,focus.col,'3 4',1.25);
+ bands.forEach(({label,y:cy,h},i)=>{
+   rect(xl-3,cy-h/2,xr-xl+6,h,i%2?'#eef2f8':'#f8f9fc',3);
+   if(h===18)rule(xl,cy,xr,cy,'#d6dfed');
+   txt(xl-7,cy+4,label,'end',ink,true)
+ });
+ rule(px,top,px,bands[3].y+5,focus.col,'3 4',1.25);
  const focusMsg=focus.title;
  phase.forEach((entry,i)=>{
-    const {j:id,col,how,title,lane:l}=entry;if(id<a||id>b)return;
+    const {j:id,col,how,title}=entry;if(id<a||id>b)return;
     const text=line[id][1]+' · '+title+'\n'+changeLabel(line[id]);
-    const r=zoom?(W<470?3.8:5.1):W<550?3.35:4.05;
-    const q=mark(x(id),lane(l),col,how,r);
-    q.setAttribute('data-knot',i);q.setAttribute('class','f-hot');spot(x(id),lane(l),i,text);
+    const {r,y:cy}=coords.get(entry);
+    const q=mark(x(id),cy,col,how,r);
+    q.setAttribute('data-knot',i);q.setAttribute('class','f-hot');spot(x(id),cy,i,text);
     if(zoom||['lead','enter','r0','note','trim','trim2','quarter'].includes(entry.id)){
        mark(x(id),py(id),col,how,r*.87);spot(x(id),py(id),i,text)
     }
  });
- for(const cy of [lane(focus.lane),z]){
+ for(const cy of [coords.get(focus).y,z]){
    shape('circle',{cx:px,cy,r:8.1,fill:'#fff',stroke:focus.col,'stroke-width':1.5});mark(px,cy,focus.col,focus.how,5.3)
  }
  refLabel(safe(px,xl+20,xr-24),14,focusMsg,focus.col);
@@ -3689,26 +3831,26 @@ function reports(){
  const left=W<390?32:39,right=W-3,step=(right-left)/group.length,t=18,b=H-33;
  const min=horizon?-40:-25,max=horizon?80:40;
  const y=v=>b-(b-t)*(v-min)/(max-min),base=y(0);
- keys([['多项改善',green,'square'],['其余披露',tint,'square'],['改善后下跌',amber,'square']]);
+ keys([['改善后上涨',up,'square'],['改善后下跌',down,'square'],['其余披露',tint,'square']]);
  for(const n of (horizon?[-40,-20,0,20,40,60,80]:[-20,-10,0,10,20,30,40])){
    rule(left,y(n),right,y(n),n?hair:slate,n?'3 3':'');txt(left-5,y(n)+4,String(n)+'%','end')
  }
  const sizes=[0,0],wins=[0,0];
  group.forEach((p,i)=>{
-   const is=p[1],r=p[win],pt=y(r),x=left+step*(i+.5),c=is?(r>0?green:amber):tint;
+   const is=p[1],r=p[win],pt=y(r),x=left+step*(i+.5),c=is?(r>0?up:down):tint;
    sizes[is]++;wins[is]+=Number(r>0);
    if(is&&i===6)rect(x-step/2,t,4*step,b-t,'#344eb0',5,.045);
    rect(x-step*.31,Math.min(pt,base),step*.62,Math.max(1,Math.abs(base-pt)),c,Math.min(2,step*.13));
    if(i%2===0&&i)rule(x-step*.5,t,x-step*.5,b,'#c3cde1','3 6');
    if(i%2===0)txt(x+step*.5,H-10,W<430?p[0].slice(2,4)+'年':p[0].slice(0,4),'middle',muted,true);
-   if((is&&step>43)||step>54||i===9)txt(x,pt+(r>0?-6:15),pct(r),'middle',r<0?amber:green,!!is);
+   if((is&&step>43)||step>54||i===9)txt(x,pt+(r>0?-6:15),pct(r),'middle',is?c:muted,!!is);
    spot(x,pt,i,p[0]+' · '+(is?'多项改善':'其余披露')+'\n随后 '+days+' 个交易日　'+pct(r))
  });
  note('改善后 '+days+' 日上涨',wins[1]+' / '+sizes[1],'例外在 2025 年八月','财报仍很强，股价此后却下跌 '+Math.abs(group[9][win])+'%。四次改善集中在同一轮增长中，不能当作四轮独立行情。',false,'其他披露上涨 '+wins[0]+' / '+sizes[0]);
  write('scale','上市后可完整比较的 12 次年报和中报。每年左为年报、右为中报。从公告后首个交易日收盘算起，比较 '+days+' 个交易日后的未复权股价。');
 }
 function breadth(){
- const pair=data.peers[era],names=['同行改善范围扩大','范围未扩大'],cols=[green,tint],ticks=['两季内同行跟上','公司连续两季改善'];
+ const pair=data.peers[era],names=['同行改善范围扩大','范围未扩大'],cols=[brand,tint],ticks=['两季内同行跟上','公司连续两季改善'];
  const y0=16,h=(H-8)/2,left=W<390?33:47,room=W-left-(W<390?60:108);
  const ratio=(r,k)=>100*r[k]/r[0],pp=(r,k)=>ratio(r,k).toFixed(1)+'%';
  keys(names.map((s,i)=>[s,cols[i],'square']));
@@ -3719,7 +3861,7 @@ function breadth(){
      const yy=y+(k+1)*h*.29,bar=room*(ratio(r,i+1)/100);
      txt(0,yy+4,k?'其余':'扩大','start',muted);
      rect(left,yy-8,room,16,'#f0f3f8',3);rect(left,yy-8,bar,16,cols[k],3);
-     txt(W-2,yy+4,(W>=390?r[i+1]+'/'+r[0]+'   ':'')+pp(r,i+1),'end',k?slate:green,true);
+     txt(W-2,yy+4,(W>=390?r[i+1]+'/'+r[0]+'   ':'')+pp(r,i+1),'end',k?slate:brand,true);
      spot(left+bar,yy,2*i+k,names[k]+'\n'+s+'　'+r[i+1]+' / '+r[0]+'　'+pp(r,i+1));
    });
    if(!i)rule(0,h-1,W,h-1)
@@ -3733,8 +3875,8 @@ function trading(){
  const {points:p,marks:m,after,ret}=data.sell,b=p.length-1,xl=45,xr=W-9,base=H-33,top=29;
  const x=j=>xl+(xr-xl)*p[j][0]/p[b][0],lo=50*Math.floor(Math.min(...p.map(t=>t[2]))/50),hi=50*Math.ceil(Math.max(...p.map(x=>x[2]))/50);
  const y=n=>base-(base-top)*(n-lo)/(hi-lo),py=j=>y(p[j][2]);
- const shade=[green,green,amber,amber,violet];
- keys([['较四月初涨跌',green,'dash'],['买入',green],['减仓',amber],['退出',violet,'diamond'],['退出后',tint,'hollow']]);
+ const shade=[up,up,down,down,violet];
+ keys([['较四月初涨跌',brand,'dash'],['建仓或加仓',up,'plus'],['减仓',down,'minus'],['退出',violet,'diamond'],['退出后',tint,'hollow']]);
  rect(x(m[4]),top,xr-x(m[4]),base-top,'#eef1fc',0,.75);
  for(let v=lo;v<=hi;v+=50){rule(xl,y(v),xr,y(v),v===100?slate:hair,v===100?'':'3 3');txt(xl-6,y(v)+4,pct(v-100),'end')}
  guide(p,0,b,x,py,y(100),i=>'较四月初 '+pct(Math.round(10*(p[i][2]-100))/10));
@@ -3742,7 +3884,7 @@ function trading(){
    const c=shade[i],active=i===action,dx=x(j),dy=py(j);
    rule(dx,dy,dx,base,c,'2 4');
    if(active)shape('circle',{cx:dx,cy:dy,r:9,fill:'#fff',stroke:c,'stroke-width':1.5});
-   mark(dx,dy,c,i===4?'diamond':'circle',active?5.8:4.6);
+   mark(dx,dy,c,i===4?'diamond':i<2?'plus':'minus',active?6:5.3);
    if(active||W>510){
       const text=active?operations[i]:['建仓','加仓','减仓','再减','退出'][i];
       if(active||Math.abs(dx-x(m[action]))>60||Math.abs(dy-py(m[action]))>50)refLabel(dx,W<511?15:dy-17,text,c);
@@ -3752,7 +3894,7 @@ function trading(){
  after.forEach((j,i)=>{
    const dx=x(j),dy=py(j),n=[5,20,60][i];
    mark(dx,dy,tint,'hollow',4);
-   if(W>490&&i!==0)refLabel(dx,Math.min(base+4,dy+27),n+'日 '+pct(ret[i]),ret[i]<0?amber:green);
+   if(W>490&&i!==0)refLabel(dx,Math.min(base+4,dy+27),n+'日 '+pct(ret[i]),ret[i]<0?down:up);
    spot(dx,dy,null,'模拟退出后 '+n+' 个交易日\n股价变化 '+pct(ret[i]))
  });
  buttonList(operations.map((s,i)=>['trade'+i,['建仓','加仓','减仓','再减','退出'][i],i===action,()=>chooseTrade(i)]));
@@ -3769,49 +3911,102 @@ function trading(){
 }
 function chooseTrade(i){halt();action=safe(i,0,4);draw()}
 function income(){
- keys([['上半年收入指数',green,'square'],['同比增速',amber,'dash']]);
- const a=32,b=W-8,band=(b-a)/6,x=i=>a+band*(i+.5),sep=H*.5,u=sep-16,v=H-29;
+ keys([['上半年收入指数',brand,'square'],['同比增速',ink,'dash']]);
+ const a=42,b=W-8,band=(b-a)/6,x=i=>a+band*(i+.5),sep=H*.5,u=sep-16,v=H-29;
  const m=n=>u-(u-23)*n/125,t=n=>v-(v-sep-23)*n/210;
  for(const y of [0,100]){rule(a,m(y),b,m(y),hair,'3 4');txt(a-6,m(y)+4,y,'end')}
  for(const y of [0,100,200]){rule(a,t(y),b,t(y),hair,'3 4');txt(a-6,t(y)+4,y+'%','end')}
  const pts=[];
  years.forEach((yr,i)=>{
   const r=data.rev[i],xx=x(i),yy=m(r),ww=band*.46;
-  rect(xx-ww/2,yy,ww,u-yy,i>3?green:'#a3b6fa',3);
-  txt(xx,yy-5,W<404?Math.round(r):r,'middle',green);
+  rect(xx-ww/2,yy,ww,u-yy,i>3?brand:'#a3b6fa',3);
+  txt(xx,yy-5,W<404?Math.round(r):r,'middle',brand);
   txt(xx,H-7,W<360?String(yr).slice(-2)+'H1':yr,'middle');
   pts.push([xx,t(data.yoy[i])]);spot(xx,yy,i,yr+' 上半年\n收入指数 '+r+'　同比 '+pct(data.yoy[i]))
  });
- path(pts,amber,2.3);
- pts.forEach(([xx,yy],i)=>{mark(xx,yy,amber);txt(xx,yy-10,pct(data.yoy[i]),'middle',amber)});
+ path(pts,ink,2.3);
+ pts.forEach(([xx,yy],i)=>{mark(xx,yy,ink);txt(xx,yy-10,pct(data.yoy[i]),'middle',ink)});
  note('上半年收入同比','+204% → +24%','增长和降速同时发生','2026 年上半年收入是上年同期的约 1.24 倍。此前一年收入约为前年的三倍，高基数也会压低增速。',true);
  write('scale','2021–2026 年上半年，同期比较。柱形以 2025 年上半年为 100。折线为同比增速，分图显示。')
 }
+function chooseProduct(i){
+ halt();focusIP=i;draw()
+}
+function productKeys(){
+ if(!legend.querySelector('[data-ip]')){
+   legend.replaceChildren();legend.setAttribute('role','group');legend.setAttribute('aria-label','选择一个系列对照历年收入，点全部恢复');
+   ['全部',...labs].forEach((title,i)=>{
+     const j=i-1,btn=add('button','',legend);btn.type='button';btn.dataset.ip=j;btn.setAttribute('aria-controls','file-plot');
+     if(j>=0){const {c,type,dash}=series[j];glyph(btn,c,type,dash)}
+     btn.append(document.createTextNode(title));
+     btn.addEventListener('click',()=>chooseProduct(j===focusIP?-1:j))
+   })
+ }
+ for(const b of legend.querySelectorAll('[data-ip]'))b.setAttribute('aria-pressed',String(+b.dataset.ip===focusIP))
+}
 function products(){
- keys(labs.map((n,i)=>[n,src[i],'dash']));
- const a=24,b=W-21,top=18,v=H-30,x=i=>a+(b-a)*i/5,y=n=>v-(v-top)*n/40;
- [0,10,20,30,40].forEach(j=>{rule(a,y(j),b,y(j),hair,'3 4');txt(a-6,y(j)+4,j,'end')});
- years.forEach((yr,i)=>{txt(x(i),H-7,W<350?String(yr).slice(-2)+'H1':yr,'middle')});
- for(const j of [4,3,2,1,0]){
+ productKeys();
+ const compact=W<430;
+ const a=compact?20:26,b=W-(compact?98:112),top=17,v=H-30,x=i=>a+(b-a)*i/5,y=n=>v-(v-top)*n/40;
+ for(const t of [0,10,20,30,40]){rule(a,y(t),b,y(t),hair,t?'3 4':'');txt(a-5,y(t)+4,t,'end')}
+ years.forEach((yr,i)=>txt(x(i),H-7,W<282?String(yr).slice(-2):W<317?String(yr).slice(-2)+'年':yr,'middle'));
+ const last=data.ip.map((s,j)=>({j,n:s[5],y:y(s[5])})).sort((a,b)=>b.n-a.n);
+ // 相邻端点保留实际高度，单独排布右侧读数。
+ const gap=compact?21:24;
+ let floor=6;
+ last.forEach(k=>{k.to=Math.max(k.y,floor);floor=k.to+gap});
+ let ceil=v-1;
+ for(let i=last.length-1;i>=0;i--){last[i].to=Math.min(last[i].to,ceil);ceil=last[i].to-gap}
+ const order=[4,3,2,1,0].filter(n=>n!==focusIP);
+ if(focusIP>=0)order.push(focusIP);
+ for(const j of order){
+   const {c,type,dash}=series[j],hot=j===focusIP,show=focusIP===-1||hot;
    const pts=[];
    data.ip[j].forEach((n,i)=>{if(n!=null)pts.push([x(i),y(n),i])});
-   path(pts,src[j],j===0?3:2);
-   pts.forEach(([xx,yy,i])=>{mark(xx,yy,src[j],'circle',j===0?5:3.7);spot(xx,yy,i,labs[j]+' · '+years[i]+' 上半年\n系列收入指数 '+data.ip[j][i])})
+   const trace=shape('g',{'data-product':j,opacity:show?1:.17});
+   shape('path',{d:pts.map(([x,y],i)=>(i?'L':'M')+x+' '+y).join(' '),stroke:c,'stroke-dasharray':dash||'none','stroke-width':hot||j===0?3:2.1,'stroke-linejoin':'round','stroke-linecap':'round',fill:'none'},trace);
+   pts.forEach(([xx,yy,i])=>{
+      mark(xx,yy,c,type,hot||j===0?5.3:4.2,trace);
+      if(show)spot(xx,yy,i,labs[j]+' · '+years[i]+' 上半年\n系列收入指数 '+data.ip[j][i]);
+      if(hot&&i<5){
+        const label=txt(xx,yy-11,data.ip[j][i].toFixed(1),'middle',c,true);
+        label.setAttribute('class','f-bold ip-value')
+      }
+   })
  }
- const x1=x(4),x2=x(5),y1=y(data.ip[0][4]),y2=y(data.ip[0][5]);
- refLabel(x2-5,y2-13,'新系列',green,1);
- if(W>460)refLabel(x1+5,y1-67,'新品可比起点',green,0);
- if(W>460)rule(x1-5,y1-57,x1-3,y1-4,green,'3 3');
- note('新品增量 ÷ 两组老品减量','约 '+data.multi+' 倍','新品接住了缺口','2026 年上半年，新系列新增收入超过老系列甲、乙减量之和。它也超过了老系列乙的同期收入。');
- write('scale','五个系列，统一按 2025 年上半年公司总收入为 100。新品仅有两期可比披露，更早不补零。连线连接披露值，线段相交不代表具体超越日期。')
+ const lineStart=compact?11:17;
+ last.forEach(k=>{
+   const {j,n,y:yy,to}=k,c=series[j].c,active=j===focusIP||focusIP<0;
+   rule(b+4,yy,b+lineStart-1,to,active?c:'#c4cad6','',1.15);
+   const label=txt(b+lineStart+2,to+4,labs[j],'start',active?c:muted,active);
+   const val=txt(W-1,to+4,n.toFixed(1),'end',active?c:muted,true);
+   label.setAttribute('data-ip-label',j);val.setAttribute('data-ip-end',j);
+   if(active)spot(b+lineStart+10,to,5,labs[j]+' · 2026 上半年\n系列收入指数 '+n.toFixed(1))
+ });
+ if(focusIP<0){
+   note('新品增量 ÷ 两组老品减量','约 '+data.multi+' 倍','新品填上了两组老品的缺口','2026 年上半年，新系列的收入增量超过两组老品的减量。但放到全公司，收入增速仍在放缓。');
+   const delta=i=>data.ip[i][5]-data.ip[i][4];
+   const bridge=add('div','',kpi);bridge.className='ip-bridge';
+   add('small','较上年同期变化（指数点）',bridge);
+   for(const [title,val] of [['新系列',delta(0)],['老系列甲、乙合计',delta(1)+delta(2)]]){
+     const r=add('div',title,bridge);
+     add('b',(val>0?'+':'−')+Math.abs(val).toFixed(1),r).style.color=val>0?up:down
+   }
+ }else{
+   const s=data.ip[focusIP],delta=s[5]-s[4],direction=delta>0?'增加':'减少';
+   const compare=focusIP===0?'这个系列只有两期可比数据，更早的收入未知。':focusIP<3?'结合新系列的增量，才能判断老品下滑对公司的影响。':'这一系列也在增长。判断新品贡献时，需要分开看其他系列的变化。';
+   note(labs[focusIP]+' · 收入指数',s[4].toFixed(1)+' → '+s[5].toFixed(1),'同比'+direction+' '+Math.abs(delta).toFixed(1)+' 个指数点','2026 年上半年与上年同期相比。'+compare,false,'2025 → 2026（上半年）')
+ }
+ write('scale','点选图例查看单个系列。各年均为上半年，2025 年上半年公司总收入为 100。新品仅有两期可比披露，更早不补零。连线交叉不代表具体超越日期。')
 }
+legend.addEventListener('keydown',e=>{if(index===2&&e.key==='Escape'){chooseProduct(-1);legend.querySelector('[data-ip="-1"]').focus({preventScroll:true})}});
 function regions(){
- keys([['区域收入同比',green,'square'],['同比收缩',amber,'square']]);
+ keys([['收入同比增长',up,'square'],['收入同比下降',down,'square']]);
  const a=W>400?85:68,b=W-32,u=H-30,t=13,span=(u-t)/4,x=n=>a+(n+25)/80*(b-a);
  [-20,0,20,40].forEach(n=>{rule(x(n),7,x(n),u,hair,n?'3 4':'',n?1:1.6);txt(x(n),H-7,n+'%','middle')});
  const names=['本土','海外甲','海外乙','海外丙'];
  data.area.forEach((d,i)=>{
-   const yy=t+span*(i+.5),end=x(d[0]),pos=d[0]>0,c=pos?green:amber;
+   const yy=t+span*(i+.5),end=x(d[0]),pos=d[0]>0,c=pos?up:down;
    txt(1,yy+4,names[i],'start',muted,true);
    rect(Math.min(end,x(0)),yy-10,Math.abs(end-x(0)),20,c,3);
    txt(end+(pos?6:-5),yy+4,pct(W<410?Number(d[0].toFixed(0)):d[0]),pos?'start':'end',c,true);
@@ -3821,7 +4016,7 @@ function regions(){
  write('scale','2026 年上半年对比上年同期，区域已化名。移动指针或轻触条形查看各渠道贡献，细项因取整可能有尾差。')
 }
 function review(){
- keys([['转弱',amber],['缓和',green],['续接或补充',tint,'hollow'],['无复算记录','#dce2ee','square']]);
+ keys([['转弱',down,'down'],['缓和',up,'up'],['续接或补充',slate,'hollow'],['无复算记录','#8d99ab','empty']]);
  const yearRows=[[2025,7,6],[2026,1,12]],a=W<460?34:50,s=(W-a)/12,h=H/3;
  const within=pins.filter(([,k])=>['risk','resume','update','ease'].includes(k));
  yearRows.forEach(([year,begin,len],row)=>{
@@ -3831,9 +4026,9 @@ function review(){
     const month=num(j+begin),key=year+'.'+month;
     const entry=within.find(([i])=>line[i][1]===key),x=a+(j+.5)*s;
     const k=entry?entry[1]:null;
-    rect(x-s*.44,v-14,s*.88,28,k==='risk'?'#e4eafa':k==='ease'?'#dde5f7':'#edf1fa',3);
-    if(k)mark(x,v,spec[k][0],spec[k][1],Math.min(5.4,s/4));
-    else rule(x-3,v,x+3,v,'#bac6dc','',1.5);
+    rect(x-s*.44,v-14,s*.88,28,k==='risk'?'#ddf1ea':k==='ease'?'#fbe7eb':k?'#e5eaf4':'#f2f4f8',3);
+    if(k)mark(x,v,spec[k][0],spec[k][1],Math.min(6.7,s*.31));
+    else rule(x-3,v,x+3,v,'#8997ad','',1.5);
     txt(x,v+30,month,'middle');
     spot(x,v,j,key+' · '+(entry?episodes[pins.indexOf(entry)][0]:'无复算记录'))
   }
@@ -3842,7 +4037,7 @@ function review(){
  txt(0,s0,'十二月周检','start',muted,true);
  const totals=[2,3,5],names=['触发','未触发','待核'];let p=0;
  totals.forEach((n,i)=>{
-  const t=n*W/10,c=[amber,green,'#cdd7e6'][i];rect(p,s0+13,t-3,17,c,3);txt(p+t/2-1,s0+49,names[i]+' '+n,'middle',i===2?muted:c,true);p+=t
+  const t=n*W/10,c=[brand,'#7990ab','#e1e6ef'][i];rect(p,s0+13,t-3,17,c,3);txt(p+t/2-1,s0+49,names[i]+' '+n,'middle',i===0?brand:muted,true);p+=t
  });
  note('12 次更新，涉及','1 轮观察','两项触发，五项还不能下结论','两处转弱都指向需求压力。样本不足、口径不同或尚未登记的五项单独保留，避免把缺数据当成平稳。');
  write('scale','上图为成长观察按月复算，2025 年 7 月起。下图为 2026 年 12 月一次周检。两种记录分开统计。')
@@ -3906,7 +4101,7 @@ for(const opt of ['filewindow','fileaxis','fdays','era']){
   }))
 }
 function set(i,focus=false){
- index=i;tabs.forEach((b,j)=>{b.setAttribute('aria-pressed',String(i===j));b.tabIndex=j===i?0:-1});
+ focusIP=-1;index=i;tabs.forEach((b,j)=>{b.setAttribute('aria-pressed',String(i===j));b.tabIndex=j===i?0:-1});
  if(focus)tabs[i].focus({preventScroll:true});
  const bits=captions[i];write('kicker',bits[0]);write('h',bits[1]);write('insight',bits[2]);
  el('file-scrub').hidden=el('file-switches').hidden=i!==0;
