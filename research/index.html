@@ -3,7 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#f6f8fc">
 <meta name="description" content="刘秋君与 AI 研究员共同研究产业与企业。查阅匿名研究案例、财报前后样本和风险提醒的历史核验。">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none';base-uri 'none';form-action 'none';object-src 'none';script-src 'sha256-fCXj7kb72NuRHUqCfFTSts+S0ku4otU+M6GdLHaaZbY=' 'sha256-wQp0/o91xQ/EOOld9glFkwyveu1Cp2buaqE3gVmS9rU=' 'sha256-0xuPvGOGJCa45XMRV4r3Imk/v40V/nwuzIt862ubHz8=' 'sha256-n1rDjeHi94dIIkM4tmrrkydZcuS+ZaTugharekt+bcc=' 'sha256-1owhRYwng6MZiVPvPfr7SK+xRlQU91nmJewGGPnxXBI=' 'sha256-UvJ+TlRvyBOztGNiyy5LGSqpWMLPeQsb+JHa+iw85p4=';style-src 'sha256-wkSVVk9GF73bbpODbKDzhi8oCAArjU5DXvvi6XiQwlc=' 'sha256-Ak4Zzljr1FVFhZkmFv/M1+ZqnSv7cMDKn+Ncu6HBXDs=';img-src 'self' data:;connect-src 'self' https://qiujun-research.chalkytrail12.chatgpt.site/reading-github;font-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';base-uri 'none';form-action 'none';object-src 'none';script-src 'sha256-fCXj7kb72NuRHUqCfFTSts+S0ku4otU+M6GdLHaaZbY=' 'sha256-wQp0/o91xQ/EOOld9glFkwyveu1Cp2buaqE3gVmS9rU=' 'sha256-0xuPvGOGJCa45XMRV4r3Imk/v40V/nwuzIt862ubHz8=' 'sha256-n1rDjeHi94dIIkM4tmrrkydZcuS+ZaTugharekt+bcc=' 'sha256-1owhRYwng6MZiVPvPfr7SK+xRlQU91nmJewGGPnxXBI=' 'sha256-QLHNChoaGRlrrwZyHkWfAobH2ce9YjH8Uj/AIRPFauo=';style-src 'sha256-wkSVVk9GF73bbpODbKDzhi8oCAArjU5DXvvi6XiQwlc=' 'sha256-Ak4Zzljr1FVFhZkmFv/M1+ZqnSv7cMDKn+Ncu6HBXDs=';img-src 'self' data:;connect-src 'self' https://qiujun-research.chalkytrail12.chatgpt.site/reading-github-auto;font-src 'self'">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NiA1NiI+PHBhdGggZmlsbD0iIzY4NTZlZSIgZD0iTTggMTggOSA3cTEtNCA1LTJsMTAgNnE1LTEgOSAwbDktNnE0LTIgNSAybDEgMTFxNCA1IDQgMTNjMCAxMy0xMSAyMC0yNCAyMFM0IDQ0IDQgMzFxMC04IDQtMTNaIi8+PHJlY3QgeD0iMTAiIHk9IjE5IiByeD0iMTEiIHdpZHRoPSIzNiIgaGVpZ2h0PSIyMiIgZmlsbD0iIzIwMWI1MCIvPjxwYXRoIGQ9Ik0yMSAyN3Y2bTE0LTZ2NiIgc3Ryb2tlPSIjYWFmZmVmIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik00NiAxMHE1IDEgNiA2IDEtNSA1LTYtNC0xLTUtNi0xIDUtNiA2IiBmaWxsPSIjZmY5MzQzIi8+PC9zdmc+" type="image/svg+xml">
 <style>/* 秋君研究室 / 演示界面 */
 :root{
@@ -2201,16 +2201,16 @@ body .segments button[aria-pressed=true]{background:white;color:var(--brand-ink)
  </div>
 </dialog>
 <dialog id="room-choice" class="room-pop" aria-labelledby="choice-title">
- <header><div><span class="label">隐私选择</span><h2 id="choice-title">帮助我改进研究室</h2></div><button class="close" aria-label="关闭阅读统计选择"><svg><use href="#i-close"/></svg></button></header>
+ <header><div><span class="label">隐私选择</span><h2 id="choice-title">匿名阅读统计</h2></div><button class="close" aria-label="关闭阅读统计选择"><svg><use href="#i-close"/></svg></button></header>
  <div class="sheet-body room-body">
- <p>同意后，这个 GitHub 页面才会向秋君在原站的私人后台发送匿名阅读统计。不参加或连不上后台，都可以照常阅读和向小橘提问。</p>
- <p>浏览器会保存随机标识，最长 30 天。统计包括访问次数、板块阅读时长、点选和输入问题的主题计数。统计不收集原话、留言、邮箱、来源网址或设备指纹，不保存 IP。网络请求由托管服务按自身规则处理。</p>
- <p>只统计同意后的阅读，保留最近 30 天。可在页尾撤回并请求删除当前标识的记录。若离线，先在本机停用，联网后可重试删除。</p>
+ <p>GitHub 版打开页面时会自动记录匿名访问。累计前台阅读满 30 秒记为有效阅读，同时读到正文至少一半记为深度阅读。</p>
+ <p>阅读数据送到秋君的私人后台。用于去重的随机浏览器标识每 30 天更换。统计不收集提问、留言、账号、来源网址或设备指纹，统计表不保存 IP。</p>
+ <p>记录保留最近 30 天。浏览器的 DNT 或 GPC 隐私设置会停用统计。可在这里停止统计并删除当前标识对应的记录。离线也可先退出，联网后再删除。</p>
  <p id="choice-status" role="status"></p>
- <div class="consent-acts"><button class="letter-cta" id="room-no" type="button">暂不分享</button><button class="letter-cta" id="room-yes" type="button">同意分享</button></div>
+ <div class="consent-acts"><button class="letter-cta" id="room-no" type="button">停止统计并删除记录</button><button class="letter-cta" id="room-yes" type="button">重新开启统计</button></div>
  </div>
 </dialog>
-<footer class="wrap"><p>秋君研究室　·　研究方法与历史案例交流<br>匿名样本经过选择，历史结果不代表未来表现。页面不提供投资建议、交易指令或产品认购。</p><button id="room-options" class="link" type="button" hidden>阅读统计设置</button><a href="#top">回到顶部 ↑</a></footer>
+<footer class="wrap"><p>秋君研究室　·　研究方法与历史案例交流<br>匿名样本经过选择，历史结果不代表未来表现。页面不提供投资建议、交易指令或产品认购。<br>此 GitHub 页面自动统计匿名阅读，可在下方设置退出。</p><button id="room-options" class="link" type="button" hidden>阅读统计设置</button><a href="#top">回到顶部 ↑</a></footer>
 <dialog id="after-close" class="room-pop" aria-labelledby="daily-title">
 <header><div><span class="label">五组每日净值 · 非实盘</span><h2 id="daily-title">盘后策略续运行模拟</h2></div><button class="close" aria-label="关闭每日净值"><svg><use href="#i-close"/></svg></button></header>
 <div class="sheet-body daily-inner">
@@ -4457,180 +4457,273 @@ const start=async()=>{
 };
 if('requestIdleCallback'in window)requestIdleCallback(start,{timeout:1250});else setTimeout(start,150);
 })();</script>
-<script>// GitHub 访问页与原站分开做选择。此入口没有留言、净值同步或后台读取权限。
-(()=>{
-'use strict';
-if(location.origin!=='https://angieliuboom-rgb.github.io'||!/^\/ai-compute-cycle\/research\/(?:index\.html)?$/.test(location.pathname)||new URLSearchParams(location.search).has('preview')||window.top!==window||!window.crypto||!window.fetch)return;
-const $=id=>document.getElementById(id),rnd=()=>Array.from(crypto.getRandomValues(new Uint8Array(16)),k=>k.toString(16).padStart(2,'0')).join('');
-const target='https://qiujun-research.chalkytrail12.chatgpt.site/reading-github';
-let key='',lastKey=0,opening=null;
-async function request(params={}){
- const ac=new AbortController(),timer=setTimeout(()=>ac.abort(),15000);
- try{
-   const response=await fetch(target,{mode:'cors',credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer',signal:ac.signal,...params});
-   if(!response.ok)throw Error();
-   return await response.json()
- }finally{clearTimeout(timer)}
-}
-async function grant(){
- const v=await request();
- if(!v.ok||typeof v.key!=='string'||!/^[a-f0-9]{64}$/.test(v.key))throw Error();
- key=v.key;lastKey=Date.now()
-}
-async function post(path,body,keepalive=false,valid=()=>true){
- const permitted=()=>valid()&&(body.erase===true||JSON.parse(localStorage.getItem('qiujun-research-pages-reading-v1')||'{}')?.id===body.browser);
- if(path!=='/reading'||!permitted()||body.allow!==true&&body.erase!==true)throw Error();
- if(!key||Date.now()-lastKey>3200000){
-   if(!opening)opening=grant().finally(()=>{opening=null});
-   await opening;
- }
- if(!permitted())throw Error();
- // On a slow route an acknowledged write can lose its response. Reuse the same sequence.
- const send=()=>request({method:'POST',headers:{'Content-Type':'application/json','X-Room':key},body:JSON.stringify(body),keepalive});
- try{return await send()}
- catch{
-   if(!keepalive&&navigator.onLine&&permitted()&&document.visibilityState==='visible'){
-     try{return await send()}catch{}
-   }
-   key='';throw Error()
- }
-}
-function research(test,github=false){
- const name=github?'qiujun-research-pages-reading-v1':'autumn-reading-v1',status=$('choice-status'),yes=$('room-yes'),no=$('room-no'),button=$('room-options');
- button.hidden=false;
- const permitted=new Set('portfolios mainRisk temper highRisk monitor trialOpen trial future cycles library ice iceLog iceRisk drops reading exposure start method style risk price attention fileGap file agent test evidence author cycle macro mistake case private other contact daily'.split(' '));
- let browser='',visit=null,opted=false,pending='',wall=0,last=0,wake=0,failed=false,acked=false,nextTry=0,seen=0;
- const age=30*86400000;
- function saved(){
-  try{
-    const q=JSON.parse(localStorage.getItem(name)||'null');
-    if(q&&Number.isFinite(q.until)&&q.until>Date.now()&&q.until<=Date.now()+age&&typeof q.id==='string'&&/^(?:off|(?:delete-)?[a-f0-9]{32})$/.test(q.id))return q.id;
-    if(q)localStorage.removeItem(name);
-  }catch{}
-  return '';
- }
- function remember(id){
-   try{localStorage.setItem(name,JSON.stringify({id,until:Date.now()+age}));return saved()===id}catch{return false}
- }
- const ask=document.createElement('button');
- ask.type='button';ask.className='link';ask.id='reading-invite';
- ask.textContent='自愿分享匿名阅读统计';
- ask.onclick=()=>button.click();
- const strip=document.createElement('div');
- strip.id='reader-control';
- strip.append(ask);
- const section=$('method');if(section)section.append(strip);
- const retry=document.createElement('button');
- retry.type='button';retry.id='reading-retry';retry.className='link';retry.textContent='重试连接';
- status.after(retry);
- const allowed=()=>opted&&!!browser&&saved()===browser;
- function stop(id=''){
-   opted=false;visit=null;browser='';failed=false;acked=false;nextTry=0;seen=0;
-   pending=id.startsWith('delete-')?id.slice(7):'';
-   labels();
- }
- function screen(){
-  const pop=document.querySelector('dialog[open]');
-  if(pop){
-   if(pop.id==='room-compose'||pop.id==='room-choice')return null;
-   return pop.id==='after-close'?'close':pop.id==='talk'?'cat':pop.id==='details'?'protocol':'compare'
-  }
-  const p=document.elementFromPoint(innerWidth*.44,Math.min(innerHeight-1,Math.max(10,innerHeight*.46)));
-  if(!p||p.closest('#contact,footer'))return null;
-  for(const [sel,id] of [['#company-file','company'],['#cycle-atlas','cycle'],['#ice','ice'],['#case-study,#cases,#firm-signal','company'],['#journey','method'],['#monitor','monitor'],['#protocol','protocol'],['#library','papers'],['#about','about'],['#record,#portfolio,#strategy-profile,#method','strategy']])
-    if(p.closest(sel))return id;
-  return 'other'
- }
- function visible(){return !document.hidden&&document.hasFocus()}
- function begin(){
-   const t=Date.now();last=t;wake=t;wall=t;
-   visit={visit:rnd(),seq:0,seconds:{},asks:{},taps:{},times:{}};
- }
- function tick(){
-  if(!opted||!visit)return;
-  const t=Date.now(),diff=t-last;last=t;
-  if((!acked&&t-wall>100000)||t>=wall+86400000||!visible()||t-wake>120000||diff<0||diff>8000)return;
-  const area=screen();if(!area)return;
-  visit.times[area]=(visit.times[area]||0)+diff;
-  visit.seconds[area]=Math.floor(visit.times[area]/1000);
- }
+<script>(() => {
+  'use strict';
+  const github = 'https://angieliuboom-rgb.github.io';
+  if (location.origin !== github || !/^\/ai-compute-cycle\/research\/(?:index\.html)?$/.test(location.pathname) ||
+      new URLSearchParams(location.search).has('preview') || window.top !== window ||
+      !window.crypto?.getRandomValues || !window.fetch) return;
 
- function sync(keep=false){
-   if(!opted||!visit)return;
-   if(!allowed()){stop(saved());return}
-   if(Date.now()<nextTry)return;
-   const now=visit,{visit:id,taps,asks,seconds}=now,seq=++now.seq;
-   const data={browser,visit:id,seq,seconds:{...seconds},asks:{...asks},taps:{...taps},allow:true};
-   post('/reading',data,keep,allowed).then(reply=>{
-     if(!reply.ok||reply.state!=='ok')throw Error();
-     if(now!==visit||seq<seen||!allowed())return;
-     seen=seq;failed=false;acked=true;nextTry=0;labels();
-   }).catch(()=>{
-     if(now!==visit||seq<seen||!allowed())return;
-     seen=seq;failed=true;nextTry=Date.now()+120000;labels();
-   });
- }
- function resume(){
-   if(!opted||!visible())return;
-   const t=Date.now();
-   if(t-wake>1800000||t>=wall+86400000){if(!allowed()){stop(saved());return}begin();seen=0;acked=false;sync()}
-   if(t-wake>120000)last=t;wake=t;
- }
- function labels(){
-   yes.hidden=!!(opted||pending);retry.hidden=!(opted&&failed);
-   button.textContent=pending?'阅读统计 · 待删除':!opted?'阅读统计 · 自愿参加':failed?'阅读统计 · 未连接':acked?'阅读统计 · 已分享':'阅读统计 · 连接中';
-   strip.hidden=!!(opted||pending||saved()==='off');
-   status.textContent=(test?'隔离测试。':'')+(pending?'已停止统计。后台删除尚未确认，联网后可重试。':!opted?'当前未参与统计。':failed?'暂时无法同步，阅读和提问不受影响。':acked?'已分享匿名统计，可随时撤回。':'已同意，正在连接私人后台。');
-   no.textContent=pending?'重试删除':opted?'撤回并删除本浏览器的记录':'暂不分享';
- }
- function agree(id){
-   if(opted&&id===browser)return;
-   browser=id;opted=true;pending='';failed=false;acked=false;nextTry=0;seen=0;begin();labels();sync()
- }
- retry.onclick=()=>{if(allowed()){nextTry=0;failed=false;acked=false;labels();sync()}};
- yes.onclick=()=>{
-   if(opted||pending)return;
-   const id=rnd();
-   if(!remember(id)){status.textContent='当前浏览器无法保存选择，统计仍然关闭。';return}
-   agree(id);$('room-choice').close()
- };
- no.onclick=async()=>{
-   no.disabled=true;
-   try{
-     const id=pending||browser;
-     if(id){
-       const erase='delete-'+id;
-       stop(erase);
-       if(!remember(erase)){try{localStorage.removeItem(name)}catch{}}
-       status.textContent='已停止统计，正在请求删除。';
-       try{const reply=await post('/reading',{browser:id,erase:true});if(!reply.ok||reply.state!=='erased')throw Error()}
-       catch{if(pending===id)labels();return}
-       if(pending!==id)return;
-     }
-     remember('off');stop();status.textContent='已关闭。'
-   }finally{no.disabled=false}
- };
- function restore(){
-   const who=saved();
-   if(/^[a-f0-9]{32}$/.test(who))agree(who);else stop(who)
- }
- restore();
- window.addEventListener('storage',e=>{if(e.key===name||e.key===null)restore()});
- window.addEventListener('pageshow',e=>{if(e.persisted)restore()});
- window.addEventListener('room:topic',e=>{
-  if(!opted||!visit||!Array.isArray(e.detail))return;
-  resume();if(!visit)return;
-  const [id,typed]=e.detail;const area=typed?visit.asks:visit.taps;
-  const item=permitted.has(id)?id:'other';area[item]=(area[item]||0)+1;sync();
- });
- for(const name of ['pointerdown','wheel','keydown','touchstart','scroll','focus'])window.addEventListener(name,resume,{passive:true});
- window.addEventListener('blur',()=>{tick();sync(true)});
- window.addEventListener('pagehide',()=>{tick();sync(true)});
- document.addEventListener('visibilitychange',()=>{if(document.hidden){tick();sync(true)}else{last=Date.now();resume()}});
- setInterval(tick,1000);
- setInterval(()=>{if(visible()&&Date.now()-wake<=135000)sync()},30000);
-}
-research(false,true);
-window.addEventListener('online',()=>{const btn=$('reading-retry');if(btn&&!btn.hidden&&document.visibilityState==='visible')btn.click()});
+  const endpoint = 'https://qiujun-research.chalkytrail12.chatgpt.site/reading-github-auto';
+  const storageKey = 'qiujun-research-pages-reading-v1';
+  const idPattern = /^[a-f0-9]{32}$/;
+  const lifetime = 30 * 86400000;
+  const $ = id => document.getElementById(id);
+  const button = $('room-options');
+  const dialog = $('room-choice');
+  const status = $('choice-status');
+  const enable = $('room-yes');
+  const disable = $('room-no');
+  const article = document.querySelector('main');
+  if (!button || !dialog || !status || !enable || !disable || !article) return;
+
+  const retry = document.createElement('button');
+  retry.type = 'button';
+  retry.id = 'reading-retry';
+  retry.className = 'link';
+  retry.textContent = '重试连接';
+  status.after(retry);
+  button.hidden = false;
+
+  const privacyOn = () => navigator.webdriver || navigator.globalPrivacyControl === true ||
+    [navigator.doNotTrack, window.doNotTrack, navigator.msDoNotTrack].some(value => /^(1|yes)$/i.test(value));
+  const visible = () => document.visibilityState === 'visible';
+  const randomId = () => Array.from(crypto.getRandomValues(new Uint8Array(16)), n => n.toString(16).padStart(2, '0')).join('');
+
+  function preference() {
+    try {
+      const raw = localStorage.getItem(storageKey);
+      if (raw === null) return '';
+      const saved = JSON.parse(raw);
+      const id = saved?.id;
+      // A decision to stop sharing remains valid after the former reader ID expires.
+      if (id === 'off' || /^delete-[a-f0-9]{32}$/.test(id || '')) return id;
+      if (idPattern.test(id || '') && Number.isFinite(saved.until)) {
+        return saved.until > Date.now() ? id : '';
+      }
+    } catch {}
+    return null;
+  }
+
+  function remember(id) {
+    try {
+      localStorage.setItem(storageKey, JSON.stringify({id, until: Date.now() + lifetime}));
+      return preference() === id;
+    } catch {
+      return false;
+    }
+  }
+
+  let page = null;
+  let localStop = false;
+  let deleting = false;
+
+  function canSend(current) {
+    return page === current && !localStop && !privacyOn() && preference() === current.browser;
+  }
+
+  function labels() {
+    const pref = preference();
+    const protectedByBrowser = privacyOn();
+    const pending = pref?.startsWith('delete-');
+    enable.hidden = protectedByBrowser || pref !== 'off';
+    disable.hidden = protectedByBrowser || pref === null || pref === 'off' || (localStop && !pending);
+    retry.hidden = protectedByBrowser || !page?.failed || !canSend(page);
+    if (protectedByBrowser) {
+      status.textContent = '当前浏览器的隐私设置已暂停阅读统计。';
+    } else if (pref === null) {
+      status.textContent = '当前浏览器无法保存统计设置，阅读统计已暂停。';
+    } else if (pending) {
+      status.textContent = '已停止统计。可联网后重试删除本浏览器标识对应的记录。';
+    } else if (pref === 'off' || localStop) {
+      status.textContent = '已关闭阅读统计。';
+    } else if (page?.failed) {
+      status.textContent = '暂时无法同步。阅读不受影响。';
+    } else if (page?.confirmed) {
+      status.textContent = '匿名统计已发送。可随时停用并删除当前标识对应的记录。';
+    } else {
+      status.textContent = '打开此页会自动统计。正在连接后台。';
+    }
+    disable.textContent = pending ? '重试删除' : '停止统计并删除记录';
+  }
+
+  async function send(payload, expected, stillAllowed) {
+    for (let attempt = 0; attempt < 2; attempt++) {
+      if (navigator.onLine === false || !stillAllowed()) return false;
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 10000);
+      try {
+        const response = await fetch(endpoint, {
+          method: 'POST', mode: 'cors', credentials: 'omit', cache: 'no-store',
+          redirect: 'error', referrerPolicy: 'no-referrer', keepalive: true,
+          headers: {'Content-Type': 'text/plain;charset=UTF-8'},
+          body: JSON.stringify(payload), signal: controller.signal
+        });
+        if (response.ok) {
+          const ack = await response.json();
+          return ack.ok === true && ack.state === expected;
+        }
+        if (response.status < 500) return false;
+      } catch {
+        // Acknowledgment can be lost after a write. Retry the same sequence number.
+      } finally {
+        clearTimeout(timeout);
+      }
+      if (!visible()) break;
+    }
+    return false;
+  }
+
+  function depthReached() {
+    const rect = article.getBoundingClientRect();
+    const viewport = window.innerHeight || document.documentElement.clientHeight;
+    if (!Number.isFinite(rect.height) || !Number.isFinite(viewport) ||
+        rect.height <= 0 || viewport <= 0 || rect.bottom <= 0 || rect.top >= viewport) return false;
+    const threshold = rect.height <= viewport ? rect.height : rect.height / 2;
+    return viewport - rect.top >= threshold;
+  }
+
+  function visibleSeconds(current) {
+    const active = current.visibleSince === null ? 0 : Math.max(0, performance.now() - current.visibleSince);
+    return Math.min(86400, Math.floor((current.foreground + active) / 1000));
+  }
+
+  function sync(force = false) {
+    const current = page;
+    if (!current || !canSend(current)) return;
+    // A long period offline must not present an unregistered session as hours old.
+    const seconds = Math.min(current.confirmed ? 86400 : 100, visibleSeconds(current));
+    if (!force && current.sentSeconds === seconds && current.sentHalf === current.half) return;
+    current.sentSeconds = seconds;
+    current.sentHalf = current.half;
+    const seq = ++current.seq;
+    const payload = {browser: current.browser, visit: current.visit, seq, seconds, half: current.half};
+    void send(payload, 'ok', () => canSend(current)).then(ok => {
+      if (!canSend(current) || seq < current.completed) return;
+      current.completed = seq;
+      current.confirmed ||= ok;
+      current.failed = !ok;
+      labels();
+    });
+  }
+
+  let wakeup = 0;
+  function schedule() {
+    clearTimeout(wakeup);
+    if (!page || !visible() || !canSend(page)) return;
+    const elapsed = visibleSeconds(page);
+    const next = (Math.floor(elapsed / 30) + 1) * 30;
+    if (next > 86400) return;
+    const active = page.visibleSince === null ? 0 : Math.max(0, performance.now() - page.visibleSince);
+    wakeup = setTimeout(() => {
+      sync();
+      schedule();
+    }, Math.max(50, next * 1000 - page.foreground - active));
+  }
+
+  function updateDepth() {
+    if (page && !page.half && visible() && canSend(page) && depthReached()) {
+      page.half = true;
+      sync();
+    }
+  }
+
+  function resume() {
+    if (!visible() || localStop || privacyOn()) return;
+    let browser = preference();
+    if (browser === '') {
+      browser = randomId();
+      if (!remember(browser)) {
+        localStop = true;
+        labels();
+        return;
+      }
+    }
+    if (!idPattern.test(browser || '')) return;
+    if (!page || page.browser !== browser) {
+      page = {browser, visit: randomId(), visibleSince: null, foreground: 0, half: false,
+        confirmed: false, failed: false, seq: 0, completed: 0, sentSeconds: -1, sentHalf: false};
+    }
+    if (page.visibleSince === null) page.visibleSince = performance.now();
+    if (depthReached()) page.half = true;
+    sync(page.failed);
+    schedule();
+  }
+
+  function pause() {
+    clearTimeout(wakeup);
+    if (!page || page.visibleSince === null) return;
+    page.foreground += Math.max(0, performance.now() - page.visibleSince);
+    page.visibleSince = null;
+    sync();
+  }
+
+  retry.onclick = () => sync(true);
+  enable.onclick = () => {
+    if (privacyOn() || preference() !== 'off' || deleting) return;
+    if (!remember(randomId())) return;
+    localStop = false;
+    page = null;
+    labels();
+    resume();
+  };
+  disable.onclick = async () => {
+    if (privacyOn() || deleting) return;
+    const pref = preference();
+    const pending = pref?.startsWith('delete-');
+    const browser = pending ? pref.slice(7) : pref;
+    localStop = true;
+    clearTimeout(wakeup);
+    page = null;
+    if (!idPattern.test(browser || '')) {
+      remember('off');
+      labels();
+      return;
+    }
+    const followup = 'delete-' + browser;
+    if (!pending && !remember(followup)) {
+      labels();
+      status.textContent = '本页已暂停，当前浏览器未能保存退出设置。';
+      return;
+    }
+    deleting = true;
+    disable.disabled = true;
+    status.textContent = '已停止统计，正在请求删除。';
+    try {
+      if (await send({browser, erase: true}, 'erased', () => !privacyOn() && preference() === followup)) {
+        if (preference() === followup) remember('off');
+      }
+    } finally {
+      deleting = false;
+      disable.disabled = false;
+      labels();
+    }
+  };
+
+  window.addEventListener('storage', e => {
+    if (e.key !== storageKey && e.key !== null) return;
+    const pref = preference();
+    if (page && pref !== page.browser) {
+      clearTimeout(wakeup);
+      page = null;
+    }
+    if (idPattern.test(pref || '')) localStop = false;
+    labels();
+    resume();
+  });
+  document.addEventListener('visibilitychange', () => visible() ? resume() : pause());
+  window.addEventListener('pagehide', pause);
+  window.addEventListener('pageshow', resume);
+  window.addEventListener('scroll', updateDepth, {passive: true});
+  window.addEventListener('resize', updateDepth, {passive: true});
+  window.addEventListener('online', () => {
+    if (visible()) {
+      const existing = page;
+      resume();
+      if (existing === page && page && !page.failed) sync(true);
+    }
+  });
+  labels();
+  resume();
 })();
 </script></body></html>
